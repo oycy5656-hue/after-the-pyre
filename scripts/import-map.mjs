@@ -1,4 +1,4 @@
-﻿// 从 FMG .map 文件里抽出可交互的 SVG 地图 + 州/城市数据
+// 从 FMG .map 文件里抽出可交互的 SVG 地图 + 州/城市数据
 // 用法: node scripts/import-map.mjs "path/to/xxx.map"
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
@@ -147,7 +147,8 @@ try {
 const alias = {
   八薮之囿: '八菽之囿',
   白韵: '白昀',
-  伊瑟兰: '伊瑟兰议邦'
+  伊瑟兰: '伊瑟兰议邦',
+  基尼格: '维瑞亚帝国'
 }
 
 const normalize = (name) =>
@@ -171,20 +172,37 @@ function matchSlug(name) {
   return null
 }
 
+// burgs(SVG 坐标) → cells(GeoJSON 坐标) 的线性变换（与 CellMap.vue 的 BURG_TRANSFORM 保持一致）
+const BURG_TRANSFORM = { sx: 0.18695, ox: -178.38, sy: -0.18751, oy: 89.56 }
+const toGeo = (v, k, o) => Math.round((v * k + o) * 10) / 10
+
+const bySlug = new Map(countries.map((c) => [c.slug, c]))
+
 const states = statesBlock
   .filter((s) => s && s.i > 0 && s.name)
   .map((s) => {
     const stateBurgs = burgs.filter((b) => b.state === s.i)
     const capital = stateBurgs.find((b) => b.capital) || null
+    const slug = matchSlug(s.name)
+    const country = slug ? bySlug.get(slug) : null
     return {
       i: s.i,
       name: s.name,
       color: colorOf[s.i] || '#8a8a8a',
-      slug: matchSlug(s.name),
+      slug,
+      country: country ? country.name : null,
       area: Math.round(s.area || 0),
       cells: s.cells || 0,
       burgCount: stateBurgs.length,
-      capital: capital ? { name: capital.name, x: capital.x, y: capital.y } : null
+      capital: capital
+        ? {
+            name: capital.name,
+            x: capital.x,
+            y: capital.y,
+            geoX: toGeo(capital.x, BURG_TRANSFORM.sx, BURG_TRANSFORM.ox),
+            geoY: toGeo(capital.y, BURG_TRANSFORM.sy, BURG_TRANSFORM.oy)
+          }
+        : null
     }
   })
 

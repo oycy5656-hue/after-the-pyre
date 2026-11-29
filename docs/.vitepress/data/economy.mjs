@@ -261,7 +261,7 @@ export default {
       "slug": "莱塔尼亚",
       "population": 283000,
       "populationText": "283K",
-      "area": 104,
+      "area": 355,
       "traits": [
         "元素灵体",
         "草木浮萍",
@@ -285,7 +285,7 @@ export default {
         "yield": 0.31042490685443513,
         "extraction": 0.022903225806451613,
         "ritual": 0.03225806451612903,
-        "exchange": 0.32284476382707306,
+        "exchange": 0.2801891627265679,
         "stability": 0.09096774193548386,
         "military": 0.05161290322580645,
         "labor": 0.05161290322580645
@@ -300,18 +300,18 @@ export default {
       "surplus": 433775162,
       "perCapitaSurplus": 1533,
       "surplusRate": 0.5848387096774194,
-      "exchange": 0.8228447638270731,
-      "radius": 67,
+      "exchange": 0.7801891627265679,
+      "radius": 110,
       "reserveMonths": 4.3,
       "levy": 5952,
-      "score": 76
+      "score": 75
     },
     {
       "name": "普拉纳",
       "slug": "普拉纳",
       "population": 156000,
       "populationText": "156K",
-      "area": 117,
+      "area": 386,
       "traits": [
         "古龙后裔",
         "草木浮萍",
@@ -330,7 +330,7 @@ export default {
         "yield": 0.171753979144554,
         "extraction": -0.03,
         "ritual": 0.01639344262295082,
-        "exchange": 0.16700319630322402,
+        "exchange": 0.12553108086917655,
         "stability": 0.1219672131147541,
         "military": 0.10655737704918034,
         "labor": 0.03278688524590164
@@ -345,18 +345,18 @@ export default {
       "surplus": 238950218,
       "perCapitaSurplus": 1532,
       "surplusRate": 0.6536065573770492,
-      "exchange": 0.667003196303224,
-      "radius": 63,
+      "exchange": 0.6255310808691765,
+      "radius": 101,
       "reserveMonths": 3.9,
       "levy": 3452,
-      "score": 78
+      "score": 77
     },
     {
       "name": "白昀",
       "slug": "白昀",
       "population": 222000,
       "populationText": "222K",
-      "area": 117,
+      "area": 258,
       "traits": [
         "凡俗之胎",
         "草木浮萍",
@@ -389,7 +389,7 @@ export default {
         "yield": 0.16099879429545244,
         "extraction": -0.03,
         "ritual": 0.010050251256281407,
-        "exchange": 0.3353972553848466,
+        "exchange": 0.3079225478474811,
         "stability": 0.10542713567839194,
         "military": 0.045226130653266326,
         "labor": 0.015075376884422108
@@ -404,18 +404,18 @@ export default {
       "surplus": 340193183,
       "perCapitaSurplus": 1532,
       "surplusRate": 0.6599497487437187,
-      "exchange": 0.8353972553848465,
-      "radius": 71,
+      "exchange": 0.8079225478474811,
+      "radius": 98,
       "reserveMonths": 3.9,
       "levy": 4641,
-      "score": 81
+      "score": 80
     },
     {
       "name": "天朝",
       "slug": "天朝",
       "population": 1241600,
       "populationText": "1241.6K",
-      "area": 208,
+      "area": 20,
       "traits": [
         "地脉衍生",
         "草木浮萍",
@@ -458,7 +458,7 @@ export default {
       "perCapitaSurplus": 1530,
       "surplusRate": 0.577521865889213,
       "exchange": 0.7550145772594752,
-      "radius": 86,
+      "radius": 35,
       "reserveMonths": 4.3,
       "levy": 25990,
       "score": 73
@@ -468,14 +468,14 @@ export default {
       "slug": "太一",
       "population": 211000,
       "populationText": "211K",
-      "area": null,
+      "area": 109,
       "traits": [],
       "traitNames": 0,
       "mod": {
         "yield": 0.1795801516557251,
         "extraction": 0,
         "ritual": 0,
-        "exchange": 0.14631679304643758,
+        "exchange": 0.2492652696350031,
         "stability": 0.02,
         "military": 0,
         "labor": 0
@@ -490,25 +490,25 @@ export default {
       "surplus": 318581007,
       "perCapitaSurplus": 1510,
       "surplusRate": 0.64,
-      "exchange": 0.6463167930464375,
-      "radius": 92,
+      "exchange": 0.7492652696350031,
+      "radius": 65,
       "reserveMonths": 3.9,
       "levy": 4220,
-      "score": 77
+      "score": 78
     },
     {
       "name": "三叉戟",
       "slug": "三叉戟",
       "population": 504000,
       "populationText": "504K",
-      "area": null,
+      "area": 123,
       "traits": [],
       "traitNames": 0,
       "mod": {
         "yield": 0.18,
         "extraction": 0.01,
         "ritual": 0,
-        "exchange": 0.12,
+        "exchange": 0.2490020340004902,
         "stability": 0,
         "military": 0,
         "labor": 0
@@ -523,25 +523,25 @@ export default {
       "surplus": 749347200,
       "perCapitaSurplus": 1487,
       "surplusRate": 0.63,
-      "exchange": 0.62,
-      "radius": 90,
+      "exchange": 0.7490020340004901,
+      "radius": 68,
       "reserveMonths": 3.8,
       "levy": 10080,
-      "score": 75
+      "score": 77
     },
     {
       "name": "亚美",
       "slug": "亚美",
       "population": 201000,
       "populationText": "201K",
-      "area": null,
+      "area": 46,
       "traits": [],
       "traitNames": 0,
       "mod": {
         "yield": 0.13832108216679742,
         "extraction": 0,
         "ritual": 0,
-        "exchange": 0.1152675684723312,
+        "exchange": 0.2465026265314444,
         "stability": 0,
         "military": 0,
         "labor": 0
@@ -556,25 +556,25 @@ export default {
       "surplus": 292867248,
       "perCapitaSurplus": 1457,
       "surplusRate": 0.6400000000000001,
-      "exchange": 0.6152675684723312,
-      "radius": 90,
+      "exchange": 0.7465026265314444,
+      "radius": 46,
       "reserveMonths": 3.7,
       "levy": 4020,
-      "score": 75
+      "score": 77
     },
     {
       "name": "圣契丹",
       "slug": "圣契丹",
       "population": 12500,
       "populationText": "12.5K",
-      "area": null,
+      "area": 72,
       "traits": [],
       "traitNames": 0,
       "mod": {
         "yield": 0.10782002610970036,
         "extraction": 0,
         "ritual": 0,
-        "exchange": 0.0865166884247503,
+        "exchange": 0.10568288975089336,
         "stability": 0.02,
         "military": 0,
         "labor": 0
@@ -589,8 +589,8 @@ export default {
       "surplus": 17725120,
       "perCapitaSurplus": 1418,
       "surplusRate": 0.64,
-      "exchange": 0.5865166884247504,
-      "radius": 88,
+      "exchange": 0.6056828897508933,
+      "radius": 50,
       "reserveMonths": 3.6,
       "levy": 250,
       "score": 75
@@ -600,14 +600,14 @@ export default {
       "slug": "恕瑞玛",
       "population": 289000,
       "populationText": "289K",
-      "area": null,
+      "area": 85,
       "traits": [],
       "traitNames": 0,
       "mod": {
         "yield": 0.16774387987393738,
         "extraction": 0.04,
         "ritual": 0,
-        "exchange": 0.15,
+        "exchange": 0.2725183133633804,
         "stability": 0.07,
         "military": 0,
         "labor": 0
@@ -622,25 +622,25 @@ export default {
       "surplus": 404973578,
       "perCapitaSurplus": 1401,
       "surplusRate": 0.6,
-      "exchange": 0.65,
-      "radius": 93,
+      "exchange": 0.7725183133633804,
+      "radius": 60,
       "reserveMonths": 3.7,
       "levy": 5780,
-      "score": 72
+      "score": 74
     },
     {
       "name": "江源",
       "slug": "江源",
       "population": 201000,
       "populationText": "201K",
-      "area": null,
+      "area": 135,
       "traits": [],
       "traitNames": 0,
       "mod": {
         "yield": 0.15832108216679744,
         "extraction": 0.04,
         "ritual": 0,
-        "exchange": 0.1452675684723312,
+        "exchange": 0.23909655158636986,
         "stability": 0.07,
         "military": 0,
         "labor": 0
@@ -655,25 +655,25 @@ export default {
       "surplus": 279387045,
       "perCapitaSurplus": 1390,
       "surplusRate": 0.6,
-      "exchange": 0.6452675684723312,
-      "radius": 92,
+      "exchange": 0.7390965515863699,
+      "radius": 71,
       "reserveMonths": 3.7,
       "levy": 4020,
-      "score": 72
+      "score": 74
     },
     {
       "name": "南真",
       "slug": "南真",
       "population": 16000,
       "populationText": "16K",
-      "area": null,
+      "area": 68,
       "traits": [],
       "traitNames": 0,
       "mod": {
         "yield": 0.07382693528269643,
         "extraction": 0,
         "ritual": 0,
-        "exchange": 0.061522446068913696,
+        "exchange": 0.09125133166488877,
         "stability": 0,
         "military": 0,
         "labor": 0
@@ -688,8 +688,8 @@ export default {
       "surplus": 21991976,
       "perCapitaSurplus": 1374,
       "surplusRate": 0.64,
-      "exchange": 0.5615224460689137,
-      "radius": 86,
+      "exchange": 0.5912513316648887,
+      "radius": 48,
       "reserveMonths": 3.4,
       "levy": 320,
       "score": 74
@@ -699,14 +699,14 @@ export default {
       "slug": "胡夏",
       "population": 15000,
       "populationText": "15K",
-      "area": null,
+      "area": 82,
       "traits": [],
       "traitNames": 0,
       "mod": {
         "yield": 0.07224719895935548,
         "extraction": 0,
         "ritual": 0,
-        "exchange": 0.06020599913279624,
+        "exchange": 0.08118819166655342,
         "stability": 0,
         "military": 0,
         "labor": 0
@@ -721,8 +721,8 @@ export default {
       "surplus": 20587146,
       "perCapitaSurplus": 1372,
       "surplusRate": 0.64,
-      "exchange": 0.5602059991327962,
-      "radius": 86,
+      "exchange": 0.5811881916665534,
+      "radius": 51,
       "reserveMonths": 3.4,
       "levy": 300,
       "score": 74
@@ -797,7 +797,7 @@ export default {
       "slug": "帕拉夏教团",
       "population": 488000,
       "populationText": "488K",
-      "area": 39,
+      "area": 184,
       "traits": [
         "元素灵体",
         "地毯孤儿",
@@ -834,7 +834,7 @@ export default {
         "yield": 0.18675496688741722,
         "extraction": 0.04415011037527595,
         "ritual": 0.03973509933774835,
-        "exchange": 0.3783002207505519,
+        "exchange": 0.3521883806700058,
         "stability": 0.09947019867549671,
         "military": 0.0794701986754967,
         "labor": 0.030905077262693165
@@ -849,18 +849,18 @@ export default {
       "surplus": 644132662,
       "perCapitaSurplus": 1320,
       "surplusRate": 0.5561147902869756,
-      "exchange": 0.8783002207505519,
-      "radius": 47,
+      "exchange": 0.8521883806700058,
+      "radius": 87,
       "reserveMonths": 3.6,
       "levy": 10536,
-      "score": 72
+      "score": 71
     },
     {
       "name": "伊瑟兰议邦",
       "slug": "伊瑟兰议邦",
       "population": 14900,
       "populationText": "14.9K",
-      "area": 78,
+      "area": 84,
       "traits": [
         "凡俗之胎",
         "业障深重",
@@ -890,7 +890,7 @@ export default {
         "yield": 0.13423072011459433,
         "extraction": 0.041299435028248586,
         "ritual": 0.01694915254237288,
-        "exchange": 0.28509956235512196,
+        "exchange": 0.28252478768540984,
         "stability": 0.09039548022598869,
         "military": 0.011299435028248588,
         "labor": 0
@@ -905,8 +905,8 @@ export default {
       "surplus": 19663242,
       "perCapitaSurplus": 1320,
       "surplusRate": 0.5817514124293784,
-      "exchange": 0.785099562355122,
-      "radius": 58,
+      "exchange": 0.7825247876854098,
+      "radius": 60,
       "reserveMonths": 3.5,
       "levy": 301,
       "score": 72
@@ -916,7 +916,7 @@ export default {
       "slug": "安格烈",
       "population": 418000,
       "populationText": "418K",
-      "area": 143,
+      "area": 298,
       "traits": [
         "凡俗之胎",
         "草木浮萍",
@@ -969,7 +969,7 @@ export default {
         "yield": 0.2517664983359065,
         "extraction": 0.016181229773462785,
         "ritual": 0.09708737864077673,
-        "exchange": 0.31140961436680437,
+        "exchange": 0.2858991962379088,
         "stability": 0.10737864077669905,
         "military": 0.18592233009708742,
         "labor": 0.03236245954692557
@@ -984,8 +984,8 @@ export default {
       "surplus": 551212177,
       "perCapitaSurplus": 1319,
       "surplusRate": 0.5267313915857605,
-      "exchange": 0.8114096143668044,
-      "radius": 76,
+      "exchange": 0.7858991962379088,
+      "radius": 103,
       "reserveMonths": 3.8,
       "levy": 9914,
       "score": 69
@@ -995,7 +995,7 @@ export default {
       "slug": "罗讷瓦尼亚",
       "population": 418000,
       "populationText": "418K",
-      "area": 182,
+      "area": 233,
       "traits": [
         "古龙后裔",
         "草木浮萍",
@@ -1019,7 +1019,7 @@ export default {
         "yield": 0.1841555838528941,
         "extraction": 0.0734448160535117,
         "ritual": 0.013377926421404682,
-        "exchange": 0.2757111339781132,
+        "exchange": 0.2671283713348377,
         "stability": 0.023244147157190632,
         "military": 0.08695652173913043,
         "labor": 0.020066889632107024
@@ -1034,8 +1034,8 @@ export default {
       "surplus": 547620076,
       "perCapitaSurplus": 1310,
       "surplusRate": 0.5531772575250836,
-      "exchange": 0.7757111339781132,
-      "radius": 82,
+      "exchange": 0.7671283713348377,
+      "radius": 91,
       "reserveMonths": 3.6,
       "levy": 9087,
       "score": 69
@@ -1045,7 +1045,7 @@ export default {
       "slug": "尼斯特",
       "population": 304000,
       "populationText": "304K",
-      "area": 182,
+      "area": 196,
       "traits": [
         "凡俗之胎",
         "业障深重",
@@ -1091,7 +1091,7 @@ export default {
         "yield": 0.19811459413439203,
         "extraction": 0.07283018867924529,
         "ritual": 0.02641509433962264,
-        "exchange": 0.49782417564989434,
+        "exchange": 0.4952494009801822,
         "stability": 0.045283018867924525,
         "military": 0.06415094339622641,
         "labor": 0.011320754716981133
@@ -1107,7 +1107,7 @@ export default {
       "perCapitaSurplus": 1296,
       "surplusRate": 0.5407547169811322,
       "exchange": 0.95,
-      "radius": 93,
+      "radius": 96,
       "reserveMonths": 3.6,
       "levy": 6470,
       "score": 70
@@ -1117,7 +1117,7 @@ export default {
       "slug": "遴选",
       "population": 323000,
       "populationText": "323K",
-      "area": 65,
+      "area": 126,
       "traits": [
         "地脉衍生",
         "地脉宠儿",
@@ -1142,7 +1142,7 @@ export default {
         "yield": 0.24224560383820318,
         "extraction": 0.08451612903225807,
         "ritual": 0.038709677419354833,
-        "exchange": 0.37150958486796304,
+        "exchange": 0.34851300978998645,
         "stability": 0.09741935483870967,
         "military": 0.04516129032258065,
         "labor": 0
@@ -1157,18 +1157,18 @@ export default {
       "surplus": 414706464,
       "perCapitaSurplus": 1284,
       "surplusRate": 0.5167741935483872,
-      "exchange": 0.871509584867963,
-      "radius": 57,
+      "exchange": 0.8485130097899864,
+      "radius": 74,
       "reserveMonths": 3.8,
       "levy": 6752,
-      "score": 68
+      "score": 67
     },
     {
       "name": "苇原中国",
       "slug": "苇原中国",
       "population": 302000,
       "populationText": "302K",
-      "area": 104,
+      "area": 286,
       "traits": [
         "元素灵体",
         "命运双生",
@@ -1185,7 +1185,7 @@ export default {
         "yield": 0.21393160275518333,
         "extraction": 0.10306306306306307,
         "ritual": 0.018018018018018018,
-        "exchange": 0.3030739243287056,
+        "exchange": 0.26792730882228466,
         "stability": 0.04297297297297298,
         "military": 0.04504504504504504,
         "labor": 0.02702702702702702
@@ -1200,18 +1200,18 @@ export default {
       "surplus": 380478973,
       "perCapitaSurplus": 1260,
       "surplusRate": 0.5189189189189191,
-      "exchange": 0.8030739243287056,
-      "radius": 66,
+      "exchange": 0.7679273088222847,
+      "radius": 99,
       "reserveMonths": 3.6,
       "levy": 6312,
-      "score": 66
+      "score": 65
     },
     {
       "name": "德拉米共和国",
       "slug": "德拉米共和国",
       "population": 2760,
       "populationText": "2.76K",
-      "area": 104,
+      "area": 119,
       "traits": [
         "凡俗之胎",
         "业障深重",
@@ -1261,7 +1261,7 @@ export default {
         "yield": 0.1460095285353809,
         "extraction": 0.04439024390243902,
         "ritual": 0.04878048780487804,
-        "exchange": 0.06009105445515448,
+        "exchange": 0.05540996468765444,
         "stability": 0.09059233449477351,
         "military": 0.10801393728222995,
         "labor": 0.045296167247386755
@@ -1276,8 +1276,8 @@ export default {
       "surplus": 3459227,
       "perCapitaSurplus": 1253,
       "surplusRate": 0.5468292682926831,
-      "exchange": 0.5600910544551545,
-      "radius": 55,
+      "exchange": 0.5554099646876545,
+      "radius": 58,
       "reserveMonths": 3.4,
       "levy": 61,
       "score": 66
@@ -1287,7 +1287,7 @@ export default {
       "slug": "雅典",
       "population": 142000,
       "populationText": "142K",
-      "area": 91,
+      "area": 117,
       "traits": [
         "元素灵体",
         "草木浮萍",
@@ -1313,7 +1313,7 @@ export default {
         "yield": 0.2114888369466989,
         "extraction": 0.08421686746987951,
         "ritual": 0.04216867469879518,
-        "exchange": 0.36153981105025834,
+        "exchange": 0.3528082534962529,
         "stability": 0.0019277108433734952,
         "military": 0.04216867469879518,
         "labor": 0.06626506024096385
@@ -1328,8 +1328,8 @@ export default {
       "surplus": 176715644,
       "perCapitaSurplus": 1244,
       "surplusRate": 0.5136144578313253,
-      "exchange": 0.8615398110502583,
-      "radius": 65,
+      "exchange": 0.8528082534962529,
+      "radius": 72,
       "reserveMonths": 3.6,
       "levy": 2960,
       "score": 66
@@ -1339,7 +1339,7 @@ export default {
       "slug": "玉海国",
       "population": 263000,
       "populationText": "263K",
-      "area": 325,
+      "area": 411,
       "traits": [
         "凡俗之胎",
         "草木浮萍",
@@ -1371,7 +1371,7 @@ export default {
         "yield": 0.25697582217549736,
         "extraction": 0.05134366925064599,
         "ritual": 0.09819121447028424,
-        "exchange": 0.28466129487683967,
+        "exchange": 0.2765046180050641,
         "stability": 0.07684754521963824,
         "military": 0.07751937984496124,
         "labor": 0.05684754521963824
@@ -1386,8 +1386,8 @@ export default {
       "surplus": 324280469,
       "perCapitaSurplus": 1233,
       "surplusRate": 0.49046511627906986,
-      "exchange": 0.7846612948768397,
-      "radius": 107,
+      "exchange": 0.7765046180050641,
+      "radius": 118,
       "reserveMonths": 3.7,
       "levy": 5668,
       "score": 64
@@ -1397,7 +1397,7 @@ export default {
       "slug": "学城",
       "population": 1300,
       "populationText": "1.3K",
-      "area": 65,
+      "area": 93,
       "traits": [
         "元素灵体",
         "草木浮萍",
@@ -1428,7 +1428,7 @@ export default {
         "yield": 0.07439100866234755,
         "extraction": 0.025839793281653745,
         "ritual": 0.09201550387596899,
-        "exchange": -0.006823456608017357,
+        "exchange": -0.010905856261135854,
         "stability": -0.005167958656330751,
         "military": 0.09167958656330749,
         "labor": 0
@@ -1443,8 +1443,8 @@ export default {
       "surplus": 1458568,
       "perCapitaSurplus": 1122,
       "surplusRate": 0.5221447028423772,
-      "exchange": 0.49317654339198264,
-      "radius": 44,
+      "exchange": 0.4890941437388642,
+      "radius": 50,
       "reserveMonths": 3,
       "levy": 28,
       "score": 61
@@ -1454,7 +1454,7 @@ export default {
       "slug": "脱欢兀鲁斯",
       "population": 32400,
       "populationText": "32.4K",
-      "area": 143,
+      "area": 511,
       "traits": [
         "地脉衍生",
         "草木浮萍",
@@ -1505,7 +1505,7 @@ export default {
         "yield": 0.13402775341231826,
         "extraction": 0.10260296540362437,
         "ritual": 0.049423393739703454,
-        "exchange": 0.20345082863930916,
+        "exchange": 0.15920403962573712,
         "stability": 0.10271828665568368,
         "military": 0.08237232289950576,
         "labor": 0.036243822075782535
@@ -1520,18 +1520,18 @@ export default {
       "surplus": 35858742,
       "perCapitaSurplus": 1107,
       "surplusRate": 0.4879736408566722,
-      "exchange": 0.7034508286393092,
-      "radius": 70,
+      "exchange": 0.6592040396257371,
+      "radius": 118,
       "reserveMonths": 3.2,
       "levy": 701,
-      "score": 61
+      "score": 60
     },
     {
       "name": "八菽之囿",
       "slug": "八菽之囿",
       "population": 412,
       "populationText": "0.412K",
-      "area": 65,
+      "area": 50,
       "traits": [
         "山岳泰坦",
         "业障深重",
@@ -1577,7 +1577,7 @@ export default {
       "perCapitaSurplus": 950,
       "surplusRate": 0.45175141242937855,
       "exchange": 0.4040454071521734,
-      "radius": 41,
+      "radius": 37,
       "reserveMonths": 2.7,
       "levy": 9,
       "score": 53
