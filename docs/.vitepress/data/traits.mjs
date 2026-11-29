@@ -6219,3 +6219,26 @@ for (const [civ, card] of Object.entries(TRAITS_BY_COUNTRY)) {
     if (!cur.civs.includes(civ)) cur.civs.push(civ)
   }
 }
+
+// ---- 新增政权档案（数据见 traits-extra.mjs）----
+import { EXTRA_TRAITS as NEW_TRAITS, EXTRA_INDEX as NEW_INDEX } from './traits-extra.mjs'
+
+for (const [k, v] of Object.entries(NEW_INDEX)) {
+  if (!TRAIT_INDEX[k]) TRAIT_INDEX[k] = { ...v, civs: [] }
+}
+
+for (const [name, card] of Object.entries(NEW_TRAITS)) {
+  card.traits = card.traits.map((t) => {
+    const idx = TRAIT_INDEX[t.name] || {}
+    return {
+      ...t,
+      category: t.category || idx.category || '',
+      desc: t.desc || idx.desc || ''
+    }
+  })
+  TRAITS_BY_COUNTRY[name] = card
+  for (const t of card.traits) {
+    const cur = TRAIT_INDEX[t.name] || (TRAIT_INDEX[t.name] = { name: t.name, category: t.category, desc: t.desc, points: t.points, civs: [] })
+    if (!cur.civs.includes(name)) cur.civs.push(name)
+  }
+}

@@ -57,3 +57,13 @@ export const GEO = {
 export function geoOf(countryName) {
   return GEO[countryName] || GEO[GEO_ALIAS[countryName]] || null
 }
+
+// ---- 新增政权地理（数据见 geography-extra.mjs）----
+import { EXTRA_GEO, EXTRA_GEO_ALIAS } from './geography-extra.mjs'
+
+for (const [k, v] of Object.entries(EXTRA_GEO)) {
+  if (!GEO[k]) GEO[k] = v
+}
+for (const [k, v] of Object.entries(EXTRA_GEO_ALIAS)) {
+  if (!GEO_ALIAS[k]) GEO_ALIAS[k] = v
+}
