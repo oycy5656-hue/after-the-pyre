@@ -257,123 +257,106 @@ export default {
   ],
   "countries": [
     {
-      "name": "鸾尾花帝国",
-      "slug": "鸾尾花帝国",
-      "population": 663000,
-      "populationText": "663K",
-      "area": 201,
+      "name": "莱塔尼亚",
+      "slug": "莱塔尼亚",
+      "population": 283000,
+      "populationText": "283K",
+      "area": 104,
       "traits": [
-        "凡俗之胎",
-        "业障深重",
-        "风中残烛",
-        "寡头共治",
-        "强者为王",
-        "神圣家族",
-        "贵族势力",
-        "稳定贵族",
-        "利益集团",
-        "文化辐射",
-        "血海深仇",
-        "僧侣集团",
-        "派系倾轧",
+        "元素灵体",
+        "草木浮萍",
+        "一方霸主",
+        "扩张习俗",
+        "劳役制度",
+        "调控主义",
         "河谷灌溉",
         "尚武传统",
+        "生殖崇拜",
+        "和谐劳作",
+        "公共建设",
+        "奇迹工匠",
         "诗人传统",
-        "英雄主义",
-        "神化祖先",
-        "优美诗歌",
-        "农耕传统",
-        "动物伙伴",
-        "凹凸河岸",
-        "季节性泛滥森林",
-        "花岗岩岛山",
-        "粮食产地"
+        "崇尚乐舞",
+        "律法主义",
+        "四角学派"
       ],
-      "traitNames": 25,
+      "traitNames": 16,
       "mod": {
-        "yield": 0.34403100775193796,
-        "extraction": 0.04617571059431524,
-        "ritual": 0.020671834625322995,
-        "exchange": 0.307641108273058,
-        "stability": 0.030335917312661498,
-        "military": 0.11369509043927647,
-        "labor": 0
+        "yield": 0.31042490685443513,
+        "extraction": 0.022903225806451613,
+        "ritual": 0.03225806451612903,
+        "exchange": 0.32284476382707306,
+        "stability": 0.09096774193548386,
+        "military": 0.05161290322580645,
+        "labor": 0.05161290322580645
       },
-      "gross": 1782185116,
-      "perCapita": 2688,
-      "extractionRate": 0.22617571059431524,
-      "ritualRate": 0.08067183462532299,
-      "upkeep": 213862214,
-      "extracted": 403086985,
-      "ritual": 143772143,
-      "surplus": 1021463774,
-      "perCapitaSurplus": 1541,
-      "surplusRate": 0.5731524547803619,
-      "exchange": 0.807641108273058,
-      "radius": 88,
-      "reserveMonths": 4.4,
-      "levy": 14768,
-      "score": 73
+      "gross": 741700497,
+      "perCapita": 2621,
+      "extractionRate": 0.2029032258064516,
+      "ritualRate": 0.09225806451612903,
+      "upkeep": 89004060,
+      "extracted": 150493423,
+      "ritual": 68427852,
+      "surplus": 433775162,
+      "perCapitaSurplus": 1533,
+      "surplusRate": 0.5848387096774194,
+      "exchange": 0.8228447638270731,
+      "radius": 67,
+      "reserveMonths": 4.3,
+      "levy": 5952,
+      "score": 76
     },
     {
-      "name": "天朝",
-      "slug": "天朝",
-      "population": 1011000,
-      "populationText": "1011K",
-      "area": null,
+      "name": "普拉纳",
+      "slug": "普拉纳",
+      "population": 156000,
+      "populationText": "156K",
+      "area": 117,
       "traits": [
-        "地脉衍生",
+        "古龙后裔",
         "草木浮萍",
-        "野性精怪",
-        "贵族势力",
-        "利益集团",
-        "派系倾轧",
-        "贡赋经济",
-        "以物易物",
-        "人口兴旺",
-        "家庭纽带",
-        "慈善主义",
-        "和谐劳作",
-        "恪守祖训",
-        "独特葬俗",
-        "农耕传统",
+        "一方霸主",
+        "佣兵经济",
+        "圣猎",
         "文化孤岛",
-        "依赖征召",
-        "粮食产地",
-        "凹凸河岸"
+        "边区民族",
+        "生殖崇拜",
+        "尚武传统",
+        "家庭纽带",
+        "崇尚乐舞"
       ],
-      "traitNames": 19,
+      "traitNames": 11,
       "mod": {
-        "yield": 0.32495626822157436,
-        "extraction": 0.05081632653061225,
-        "ritual": 0.011661807580174929,
-        "exchange": 0.11501457725947521,
-        "stability": 0.07247813411078717,
-        "military": 0.046647230320699715,
-        "labor": 0.04081632653061225
+        "yield": 0.171753979144554,
+        "extraction": -0.03,
+        "ritual": 0.01639344262295082,
+        "exchange": 0.16700319630322402,
+        "stability": 0.1219672131147541,
+        "military": 0.10655737704918034,
+        "labor": 0.03278688524590164
       },
-      "gross": 2679061574,
-      "perCapita": 2650,
-      "extractionRate": 0.23081632653061224,
-      "ritualRate": 0.07166180758017493,
-      "upkeep": 321487389,
-      "extracted": 618371151,
-      "ritual": 191986395,
-      "surplus": 1547216639,
-      "perCapitaSurplus": 1530,
-      "surplusRate": 0.5775218658892128,
-      "exchange": 0.6150145772594752,
-      "radius": 90,
-      "reserveMonths": 4.3,
-      "levy": 21163,
-      "score": 71
+      "gross": 365587241,
+      "perCapita": 2344,
+      "extractionRate": 0.15,
+      "ritualRate": 0.07639344262295082,
+      "upkeep": 43870469,
+      "extracted": 54838086,
+      "ritual": 27928468,
+      "surplus": 238950218,
+      "perCapitaSurplus": 1532,
+      "surplusRate": 0.6536065573770492,
+      "exchange": 0.667003196303224,
+      "radius": 63,
+      "reserveMonths": 3.9,
+      "levy": 3452,
+      "score": 78
     },
     {
       "name": "白昀",
       "slug": "白昀",
-      "population": 201000,
-      "populationText": "201K",
-      "area": 149,
+      "population": 222000,
+      "populationText": "222K",
+      "area": 117,
       "traits": [
         "凡俗之胎",
         "草木浮萍",
@@ -403,270 +386,352 @@ export default {
       ],
       "traitNames": 25,
       "mod": {
-        "yield": 0.15842158467936024,
+        "yield": 0.16099879429545244,
         "extraction": -0.03,
         "ritual": 0.010050251256281407,
-        "exchange": 0.3213969948090688,
+        "exchange": 0.3353972553848466,
         "stability": 0.10542713567839194,
         "military": 0.045226130653266326,
         "labor": 0.015075376884422108
       },
-      "gross": 465685477,
-      "perCapita": 2317,
+      "gross": 515483465,
+      "perCapita": 2322,
       "extractionRate": 0.15,
       "ritualRate": 0.0700502512562814,
-      "upkeep": 55882257,
-      "extracted": 69852822,
-      "ritual": 32621385,
-      "surplus": 307329014,
-      "perCapitaSurplus": 1529,
-      "surplusRate": 0.6599497487437186,
-      "exchange": 0.8213969948090688,
-      "radius": 78,
-      "reserveMonths": 3.8,
-      "levy": 4202,
+      "upkeep": 61858016,
+      "extracted": 77322520,
+      "ritual": 36109746,
+      "surplus": 340193183,
+      "perCapitaSurplus": 1532,
+      "surplusRate": 0.6599497487437187,
+      "exchange": 0.8353972553848465,
+      "radius": 71,
+      "reserveMonths": 3.9,
+      "levy": 4641,
       "score": 81
     },
     {
-      "name": "莱塔尼亚",
-      "slug": "莱塔尼亚",
-      "population": 227000,
-      "populationText": "227K",
-      "area": 156,
+      "name": "天朝",
+      "slug": "天朝",
+      "population": 1241600,
+      "populationText": "1241.6K",
+      "area": 208,
       "traits": [
-        "元素灵体",
+        "地脉衍生",
         "草木浮萍",
-        "一方霸主",
-        "扩张习俗",
-        "劳役制度",
-        "调控主义",
-        "河谷灌溉",
-        "尚武传统",
-        "生殖崇拜",
+        "野性精怪",
+        "贵族势力",
+        "利益集团",
+        "派系倾轧",
+        "贡赋经济",
+        "以物易物",
+        "人口兴旺",
+        "家庭纽带",
+        "慈善主义",
         "和谐劳作",
-        "公共建设",
-        "奇迹工匠",
-        "诗人传统",
-        "崇尚乐舞",
-        "律法主义",
-        "四角学派"
+        "恪守祖训",
+        "独特葬俗",
+        "农耕传统",
+        "文化孤岛",
+        "依赖征召",
+        "粮食产地",
+        "凹凸河岸"
       ],
-      "traitNames": 16,
+      "traitNames": 19,
       "mod": {
-        "yield": 0.30470189727164015,
-        "extraction": 0.022903225806451613,
-        "ritual": 0.03225806451612903,
-        "exchange": 0.2989933591861479,
-        "stability": 0.09096774193548386,
-        "military": 0.05161290322580645,
-        "labor": 0.05161290322580645
+        "yield": 0.32495626822157436,
+        "extraction": 0.05081632653061225,
+        "ritual": 0.011661807580174929,
+        "exchange": 0.2550145772594752,
+        "stability": 0.07247813411078717,
+        "military": 0.046647230320699715,
+        "labor": 0.04081632653061225
       },
-      "gross": 592334661,
-      "perCapita": 2609,
-      "extractionRate": 0.2029032258064516,
-      "ritualRate": 0.09225806451612903,
-      "upkeep": 71080159,
-      "extracted": 120186614,
-      "ritual": 54647649,
-      "surplus": 346420239,
-      "perCapitaSurplus": 1526,
-      "surplusRate": 0.5848387096774194,
-      "exchange": 0.7989933591861479,
-      "radius": 78,
+      "gross": 3290131405,
+      "perCapita": 2650,
+      "extractionRate": 0.23081632653061224,
+      "ritualRate": 0.07166180758017493,
+      "upkeep": 394815769,
+      "extracted": 759416045,
+      "ritual": 235776764,
+      "surplus": 1900122828,
+      "perCapitaSurplus": 1530,
+      "surplusRate": 0.577521865889213,
+      "exchange": 0.7550145772594752,
+      "radius": 86,
       "reserveMonths": 4.3,
-      "levy": 4774,
+      "levy": 25990,
+      "score": 73
+    },
+    {
+      "name": "太一",
+      "slug": "太一",
+      "population": 211000,
+      "populationText": "211K",
+      "area": null,
+      "traits": [],
+      "traitNames": 0,
+      "mod": {
+        "yield": 0.1795801516557251,
+        "extraction": 0,
+        "ritual": 0,
+        "exchange": 0.14631679304643758,
+        "stability": 0.02,
+        "military": 0,
+        "labor": 0
+      },
+      "gross": 497782824,
+      "perCapita": 2359,
+      "extractionRate": 0.18,
+      "ritualRate": 0.06,
+      "upkeep": 59733939,
+      "extracted": 89600908,
+      "ritual": 29866969,
+      "surplus": 318581007,
+      "perCapitaSurplus": 1510,
+      "surplusRate": 0.64,
+      "exchange": 0.6463167930464375,
+      "radius": 92,
+      "reserveMonths": 3.9,
+      "levy": 4220,
+      "score": 77
+    },
+    {
+      "name": "三叉戟",
+      "slug": "三叉戟",
+      "population": 504000,
+      "populationText": "504K",
+      "area": null,
+      "traits": [],
+      "traitNames": 0,
+      "mod": {
+        "yield": 0.18,
+        "extraction": 0.01,
+        "ritual": 0,
+        "exchange": 0.12,
+        "stability": 0,
+        "military": 0,
+        "labor": 0
+      },
+      "gross": 1189440000,
+      "perCapita": 2360,
+      "extractionRate": 0.19,
+      "ritualRate": 0.06,
+      "upkeep": 142732800,
+      "extracted": 225993600,
+      "ritual": 71366400,
+      "surplus": 749347200,
+      "perCapitaSurplus": 1487,
+      "surplusRate": 0.63,
+      "exchange": 0.62,
+      "radius": 90,
+      "reserveMonths": 3.8,
+      "levy": 10080,
       "score": 75
     },
     {
-      "name": "薪炎龙庭",
-      "slug": "薪炎龙庭",
-      "population": 15400,
-      "populationText": "15.4K",
-      "area": 340,
-      "traits": [
-        "凡俗之胎",
-        "业障深重",
-        "魔神之力",
-        "血海深仇",
-        "复国主义",
-        "蛮族",
-        "多元联合",
-        "利益集团",
-        "派系倾轧",
-        "河谷灌溉",
-        "以物易物",
-        "贡赋经济",
-        "调控主义",
-        "劳役制度",
-        "文化孤岛",
-        "四角学派",
-        "公共建设",
-        "尚武传统",
-        "生殖崇拜",
-        "和谐劳作",
-        "圣山",
-        "大迁徙的记忆",
-        "边区民族",
-        "多元主义",
-        "猎首传统",
-        "神化祖先",
-        "追求财富",
-        "奇迹工匠",
-        "动物伙伴",
-        "魔兽军团",
-        "依赖征召",
-        "职业军团",
-        "荒野灰丘",
-        "凹凸河岸",
-        "泥炭沼泽",
-        "铁矿"
-      ],
-      "traitNames": 36,
+      "name": "亚美",
+      "slug": "亚美",
+      "population": 201000,
+      "populationText": "201K",
+      "area": null,
+      "traits": [],
+      "traitNames": 0,
       "mod": {
-        "yield": 0.15950480411120832,
-        "extraction": 0.001496062992125985,
-        "ritual": 0.011811023622047242,
-        "exchange": 0.04259561544607901,
-        "stability": 0.03968503937007874,
-        "military": 0.1574803149606299,
-        "labor": 0.051181102362204724
+        "yield": 0.13832108216679742,
+        "extraction": 0,
+        "ritual": 0,
+        "exchange": 0.1152675684723312,
+        "stability": 0,
+        "military": 0,
+        "labor": 0
       },
-      "gross": 35712748,
-      "perCapita": 2319,
-      "extractionRate": 0.18149606299212598,
-      "ritualRate": 0.07181102362204723,
-      "upkeep": 4285530,
-      "extracted": 6481723,
-      "ritual": 2564569,
-      "surplus": 22380926,
-      "perCapitaSurplus": 1453,
-      "surplusRate": 0.6266929133858268,
-      "exchange": 0.542595615446079,
-      "radius": 89,
+      "gross": 457605075,
+      "perCapita": 2277,
+      "extractionRate": 0.18,
+      "ritualRate": 0.06,
+      "upkeep": 54912609,
+      "extracted": 82368914,
+      "ritual": 27456305,
+      "surplus": 292867248,
+      "perCapitaSurplus": 1457,
+      "surplusRate": 0.6400000000000001,
+      "exchange": 0.6152675684723312,
+      "radius": 90,
       "reserveMonths": 3.7,
-      "levy": 357,
+      "levy": 4020,
+      "score": 75
+    },
+    {
+      "name": "圣契丹",
+      "slug": "圣契丹",
+      "population": 12500,
+      "populationText": "12.5K",
+      "area": null,
+      "traits": [],
+      "traitNames": 0,
+      "mod": {
+        "yield": 0.10782002610970036,
+        "extraction": 0,
+        "ritual": 0,
+        "exchange": 0.0865166884247503,
+        "stability": 0.02,
+        "military": 0,
+        "labor": 0
+      },
+      "gross": 27695501,
+      "perCapita": 2216,
+      "extractionRate": 0.18,
+      "ritualRate": 0.06,
+      "upkeep": 3323460,
+      "extracted": 4985190,
+      "ritual": 1661730,
+      "surplus": 17725120,
+      "perCapitaSurplus": 1418,
+      "surplusRate": 0.64,
+      "exchange": 0.5865166884247504,
+      "radius": 88,
+      "reserveMonths": 3.6,
+      "levy": 250,
+      "score": 75
+    },
+    {
+      "name": "恕瑞玛",
+      "slug": "恕瑞玛",
+      "population": 289000,
+      "populationText": "289K",
+      "area": null,
+      "traits": [],
+      "traitNames": 0,
+      "mod": {
+        "yield": 0.16774387987393738,
+        "extraction": 0.04,
+        "ritual": 0,
+        "exchange": 0.15,
+        "stability": 0.07,
+        "military": 0,
+        "labor": 0
+      },
+      "gross": 674955963,
+      "perCapita": 2335,
+      "extractionRate": 0.22,
+      "ritualRate": 0.06,
+      "upkeep": 80994716,
+      "extracted": 148490312,
+      "ritual": 40497358,
+      "surplus": 404973578,
+      "perCapitaSurplus": 1401,
+      "surplusRate": 0.6,
+      "exchange": 0.65,
+      "radius": 93,
+      "reserveMonths": 3.7,
+      "levy": 5780,
+      "score": 72
+    },
+    {
+      "name": "江源",
+      "slug": "江源",
+      "population": 201000,
+      "populationText": "201K",
+      "area": null,
+      "traits": [],
+      "traitNames": 0,
+      "mod": {
+        "yield": 0.15832108216679744,
+        "extraction": 0.04,
+        "ritual": 0,
+        "exchange": 0.1452675684723312,
+        "stability": 0.07,
+        "military": 0,
+        "labor": 0
+      },
+      "gross": 465645075,
+      "perCapita": 2317,
+      "extractionRate": 0.22,
+      "ritualRate": 0.06,
+      "upkeep": 55877409,
+      "extracted": 102441917,
+      "ritual": 27938705,
+      "surplus": 279387045,
+      "perCapitaSurplus": 1390,
+      "surplusRate": 0.6,
+      "exchange": 0.6452675684723312,
+      "radius": 92,
+      "reserveMonths": 3.7,
+      "levy": 4020,
+      "score": 72
+    },
+    {
+      "name": "南真",
+      "slug": "南真",
+      "population": 16000,
+      "populationText": "16K",
+      "area": null,
+      "traits": [],
+      "traitNames": 0,
+      "mod": {
+        "yield": 0.07382693528269643,
+        "extraction": 0,
+        "ritual": 0,
+        "exchange": 0.061522446068913696,
+        "stability": 0,
+        "military": 0,
+        "labor": 0
+      },
+      "gross": 34362462,
+      "perCapita": 2148,
+      "extractionRate": 0.18,
+      "ritualRate": 0.06,
+      "upkeep": 4123495,
+      "extracted": 6185243,
+      "ritual": 2061748,
+      "surplus": 21991976,
+      "perCapitaSurplus": 1374,
+      "surplusRate": 0.64,
+      "exchange": 0.5615224460689137,
+      "radius": 86,
+      "reserveMonths": 3.4,
+      "levy": 320,
       "score": 74
     },
     {
-      "name": "华国",
-      "slug": "华国",
-      "population": 51000,
-      "populationText": "51K",
-      "area": 92,
-      "traits": [
-        "凡俗之胎",
-        "业障深重",
-        "一方霸主",
-        "扩张习俗",
-        "技术优势",
-        "军事兄弟会",
-        "恐怖统治",
-        "缓冲地带",
-        "朝秦暮楚",
-        "内弭夫兄",
-        "佣兵经济",
-        "垂直游牧",
-        "贡赋经济",
-        "劳役制度",
-        "迁民垦殖",
-        "军事殖民",
-        "爱好闯荡",
-        "四海为家",
-        "大流散",
-        "家庭纽带",
-        "和谐劳作",
-        "尚武传统",
-        "四角学派",
-        "神化祖先",
-        "优美诗歌",
-        "诗人传统",
-        "海上人生",
-        "哲人主义",
-        "奇迹工匠",
-        "孤立主义",
-        "文化孤岛",
-        "职业军团",
-        "战争法师",
-        "常胜之军",
-        "海军传统",
-        "凹凸河岸"
-      ],
-      "traitNames": 36,
+      "name": "胡夏",
+      "slug": "胡夏",
+      "population": 15000,
+      "populationText": "15K",
+      "area": null,
+      "traits": [],
+      "traitNames": 0,
       "mod": {
-        "yield": 0.23138539746848166,
-        "extraction": 0.04330708661417323,
-        "ritual": 0.011811023622047242,
-        "exchange": 0.23435787319216667,
-        "stability": 0.08724409448818897,
-        "military": 0.22,
-        "labor": 0.055118110236220465
+        "yield": 0.07224719895935548,
+        "extraction": 0,
+        "ritual": 0,
+        "exchange": 0.06020599913279624,
+        "stability": 0,
+        "military": 0,
+        "labor": 0
       },
-      "gross": 125601311,
-      "perCapita": 2463,
-      "extractionRate": 0.22330708661417323,
-      "ritualRate": 0.07181102362204723,
-      "upkeep": 15072157,
-      "extracted": 28047663,
-      "ritual": 9019559,
-      "surplus": 73461932,
-      "perCapitaSurplus": 1440,
-      "surplusRate": 0.5848818897637795,
-      "exchange": 0.7343578731921667,
-      "radius": 60,
-      "reserveMonths": 3.9,
-      "levy": 1244,
-      "score": 73
-    },
-    {
-      "name": "普拉纳",
-      "slug": "普拉纳",
-      "population": 2500,
-      "populationText": "2.5K",
-      "area": 139,
-      "traits": [
-        "古龙后裔",
-        "草木浮萍",
-        "一方霸主",
-        "佣兵经济",
-        "圣猎",
-        "文化孤岛",
-        "边区民族",
-        "生殖崇拜",
-        "尚武传统",
-        "家庭纽带",
-        "崇尚乐舞"
-      ],
-      "traitNames": 11,
-      "mod": {
-        "yield": 0.07264408266101653,
-        "extraction": -0.03,
-        "ritual": 0.01639344262295082,
-        "exchange": -0.06518946635495246,
-        "stability": 0.1219672131147541,
-        "military": 0.10655737704918034,
-        "labor": 0.03278688524590164
-      },
-      "gross": 5363220,
-      "perCapita": 2145,
-      "extractionRate": 0.15,
-      "ritualRate": 0.07639344262295082,
-      "upkeep": 643586,
-      "extracted": 804483,
-      "ritual": 409715,
-      "surplus": 3505436,
-      "perCapitaSurplus": 1402,
-      "surplusRate": 0.6536065573770492,
-      "exchange": 0.4348105336450475,
-      "radius": 56,
+      "gross": 32167416,
+      "perCapita": 2144,
+      "extractionRate": 0.18,
+      "ritualRate": 0.06,
+      "upkeep": 3860090,
+      "extracted": 5790135,
+      "ritual": 1930045,
+      "surplus": 20587146,
+      "perCapitaSurplus": 1372,
+      "surplusRate": 0.64,
+      "exchange": 0.5602059991327962,
+      "radius": 86,
       "reserveMonths": 3.4,
-      "levy": 55,
-      "score": 73
+      "levy": 300,
+      "score": 74
     },
     {
       "name": "维瑞亚帝国",
       "slug": "维瑞亚帝国",
-      "population": 228000,
-      "populationText": "228K",
+      "population": 394000,
+      "populationText": "394K",
       "area": null,
       "traits": [
         "凡俗之胎",
@@ -703,36 +768,99 @@ export default {
       ],
       "traitNames": 31,
       "mod": {
-        "yield": 0.2145702613907244,
+        "yield": 0.22877595818791874,
         "extraction": 0.06298013245033114,
         "ritual": 0.026490066225165566,
-        "exchange": 0.122406785154522,
+        "exchange": 0.12441501103752758,
         "stability": -0.039735099337748325,
         "military": 0.16,
         "labor": 0.11479028697571747
       },
-      "gross": 553844039,
-      "perCapita": 2429,
+      "gross": 968275455,
+      "perCapita": 2458,
       "extractionRate": 0.24298013245033112,
       "ritualRate": 0.08649006622516556,
-      "upkeep": 66461285,
-      "extracted": 134573098,
-      "ritual": 47902008,
-      "surplus": 304907649,
-      "perCapitaSurplus": 1337,
-      "surplusRate": 0.5505298013245032,
-      "exchange": 0.622406785154522,
-      "radius": 90,
-      "reserveMonths": 3.7,
-      "levy": 5290,
+      "upkeep": 116193055,
+      "extracted": 235271698,
+      "ritual": 83746208,
+      "surplus": 533064494,
+      "perCapitaSurplus": 1353,
+      "surplusRate": 0.5505298013245035,
+      "exchange": 0.6244150110375276,
+      "radius": 91,
+      "reserveMonths": 3.8,
+      "levy": 9141,
       "score": 66
+    },
+    {
+      "name": "帕拉夏教团",
+      "slug": "帕拉夏教团",
+      "population": 488000,
+      "populationText": "488K",
+      "area": 39,
+      "traits": [
+        "元素灵体",
+        "地毯孤儿",
+        "一方霸王",
+        "缓冲地带",
+        "朝贡体系",
+        "僧侣集团",
+        "门阀习俗",
+        "建国主义",
+        "广场政治",
+        "贵族势力",
+        "佣兵经济",
+        "狂信之众",
+        "乐于接济",
+        "文化孤岛",
+        "爱好网络",
+        "四海为家",
+        "诗人传统",
+        "尚武传统",
+        "优秀诗歌",
+        "边缘民族",
+        "家庭纽带",
+        "社会等级",
+        "慈善主义",
+        "通用语",
+        "游语传统",
+        "大迁徙的记忆",
+        "浪漫主义",
+        "依赖征召",
+        "凹凸河岸"
+      ],
+      "traitNames": 29,
+      "mod": {
+        "yield": 0.18675496688741722,
+        "extraction": 0.04415011037527595,
+        "ritual": 0.03973509933774835,
+        "exchange": 0.3783002207505519,
+        "stability": 0.09947019867549671,
+        "military": 0.0794701986754967,
+        "labor": 0.030905077262693165
+      },
+      "gross": 1158272848,
+      "perCapita": 2374,
+      "extractionRate": 0.22415011037527593,
+      "ritualRate": 0.09973509933774835,
+      "upkeep": 138992742,
+      "extracted": 259626987,
+      "ritual": 115520458,
+      "surplus": 644132662,
+      "perCapitaSurplus": 1320,
+      "surplusRate": 0.5561147902869756,
+      "exchange": 0.8783002207505519,
+      "radius": 47,
+      "reserveMonths": 3.6,
+      "levy": 10536,
+      "score": 72
     },
     {
       "name": "伊瑟兰议邦",
       "slug": "伊瑟兰议邦",
-      "population": 14800,
-      "populationText": "14.8K",
-      "area": 84,
+      "population": 14900,
+      "populationText": "14.9K",
+      "area": 78,
       "traits": [
         "凡俗之胎",
         "业障深重",
@@ -759,36 +887,36 @@ export default {
       ],
       "traitNames": 22,
       "mod": {
-        "yield": 0.1340663178726326,
+        "yield": 0.13423072011459433,
         "extraction": 0.041299435028248586,
         "ritual": 0.01694915254237288,
-        "exchange": 0.2821538215757231,
+        "exchange": 0.28509956235512196,
         "stability": 0.09039548022598869,
         "military": 0.011299435028248588,
         "labor": 0
       },
-      "gross": 33568363,
+      "gross": 33800075,
       "perCapita": 2268,
       "extractionRate": 0.2212994350282486,
       "ritualRate": 0.07694915254237288,
-      "upkeep": 4028204,
-      "extracted": 7428660,
-      "ritual": 2583057,
-      "surplus": 19528443,
-      "perCapitaSurplus": 1319,
-      "surplusRate": 0.5817514124293786,
-      "exchange": 0.7821538215757231,
-      "radius": 60,
+      "upkeep": 4056009,
+      "extracted": 7479938,
+      "ritual": 2600887,
+      "surplus": 19663242,
+      "perCapitaSurplus": 1320,
+      "surplusRate": 0.5817514124293784,
+      "exchange": 0.785099562355122,
+      "radius": 58,
       "reserveMonths": 3.5,
-      "levy": 299,
+      "levy": 301,
       "score": 72
     },
     {
       "name": "安格烈",
       "slug": "安格烈",
-      "population": 346000,
-      "populationText": "346K",
-      "area": 164,
+      "population": 418000,
+      "populationText": "418K",
+      "area": 143,
       "traits": [
         "凡俗之胎",
         "草木浮萍",
@@ -838,36 +966,36 @@ export default {
       ],
       "traitNames": 45,
       "mod": {
-        "yield": 0.24685342544538122,
+        "yield": 0.2517664983359065,
         "extraction": 0.016181229773462785,
         "ritual": 0.09708737864077673,
-        "exchange": 0.3000809748816128,
+        "exchange": 0.31140961436680437,
         "stability": 0.10737864077669905,
         "military": 0.18592233009708742,
         "labor": 0.03236245954692557
       },
-      "gross": 862822570,
-      "perCapita": 2494,
+      "gross": 1046476793,
+      "perCapita": 2504,
       "extractionRate": 0.19618122977346278,
       "ritualRate": 0.1570873786407767,
-      "upkeep": 103538708,
-      "extracted": 169269593,
-      "ritual": 135538536,
-      "surplus": 454475733,
-      "perCapitaSurplus": 1314,
-      "surplusRate": 0.5267313915857604,
-      "exchange": 0.8000809748816128,
-      "radius": 80,
+      "upkeep": 125577215,
+      "extracted": 205299104,
+      "ritual": 164388296,
+      "surplus": 551212177,
+      "perCapitaSurplus": 1319,
+      "surplusRate": 0.5267313915857605,
+      "exchange": 0.8114096143668044,
+      "radius": 76,
       "reserveMonths": 3.8,
-      "levy": 8207,
+      "levy": 9914,
       "score": 69
     },
     {
       "name": "罗讷瓦尼亚",
       "slug": "罗讷瓦尼亚",
-      "population": 326000,
-      "populationText": "326K",
-      "area": 233,
+      "population": 418000,
+      "populationText": "418K",
+      "area": 182,
       "traits": [
         "古龙后裔",
         "草木浮萍",
@@ -888,36 +1016,36 @@ export default {
       ],
       "traitNames": 16,
       "mod": {
-        "yield": 0.17769560763453354,
+        "yield": 0.1841555838528941,
         "extraction": 0.0734448160535117,
         "ritual": 0.013377926421404682,
-        "exchange": 0.25849167679827,
+        "exchange": 0.2757111339781132,
         "stability": 0.023244147157190632,
         "military": 0.08695652173913043,
         "labor": 0.020066889632107024
       },
-      "gross": 767857536,
-      "perCapita": 2355,
+      "gross": 989954068,
+      "perCapita": 2368,
       "extractionRate": 0.2534448160535117,
       "ritualRate": 0.07337792642140469,
-      "upkeep": 92142904,
-      "extracted": 194609512,
-      "ritual": 56343794,
-      "surplus": 424761326,
-      "perCapitaSurplus": 1303,
-      "surplusRate": 0.5531772575250835,
-      "exchange": 0.75849167679827,
-      "radius": 90,
+      "upkeep": 118794488,
+      "extracted": 250898727,
+      "ritual": 72640777,
+      "surplus": 547620076,
+      "perCapitaSurplus": 1310,
+      "surplusRate": 0.5531772575250836,
+      "exchange": 0.7757111339781132,
+      "radius": 82,
       "reserveMonths": 3.6,
-      "levy": 7087,
-      "score": 68
+      "levy": 9087,
+      "score": 69
     },
     {
       "name": "尼斯特",
       "slug": "尼斯特",
-      "population": 249000,
-      "populationText": "249K",
-      "area": 167,
+      "population": 304000,
+      "populationText": "304K",
+      "area": 182,
       "traits": [
         "凡俗之胎",
         "业障深重",
@@ -960,36 +1088,373 @@ export default {
       ],
       "traitNames": 38,
       "mod": {
-        "yield": 0.19293300429390714,
+        "yield": 0.19811459413439203,
         "extraction": 0.07283018867924529,
         "ritual": 0.02641509433962264,
-        "exchange": 0.4937756305094541,
+        "exchange": 0.49782417564989434,
         "stability": 0.045283018867924525,
         "military": 0.06415094339622641,
         "labor": 0.011320754716981133
       },
-      "gross": 594080636,
-      "perCapita": 2386,
+      "gross": 728453673,
+      "perCapita": 2396,
       "extractionRate": 0.2528301886792453,
       "ritualRate": 0.08641509433962263,
-      "upkeep": 71289676,
-      "extracted": 150201519,
-      "ritual": 51337534,
-      "surplus": 321251906,
-      "perCapitaSurplus": 1290,
-      "surplusRate": 0.5407547169811321,
+      "upkeep": 87414441,
+      "extracted": 184175080,
+      "ritual": 62949393,
+      "surplus": 393914760,
+      "perCapitaSurplus": 1296,
+      "surplusRate": 0.5407547169811322,
       "exchange": 0.95,
-      "radius": 89,
+      "radius": 93,
       "reserveMonths": 3.6,
-      "levy": 5299,
+      "levy": 6470,
       "score": 70
+    },
+    {
+      "name": "遴选",
+      "slug": "遴选",
+      "population": 323000,
+      "populationText": "323K",
+      "area": 65,
+      "traits": [
+        "地脉衍生",
+        "地脉宠儿",
+        "一方霸主",
+        "僧侣集团",
+        "利益集团",
+        "派系倾轧",
+        "贵族势力",
+        "贡赋经济",
+        "尚武传统",
+        "恪守祖训",
+        "神化祖先",
+        "社会等级",
+        "公共建设",
+        "和谐劳作",
+        "优美诗歌",
+        "崇尚乐舞",
+        "凹凸河岸"
+      ],
+      "traitNames": 17,
+      "mod": {
+        "yield": 0.24224560383820318,
+        "extraction": 0.08451612903225807,
+        "ritual": 0.038709677419354833,
+        "exchange": 0.37150958486796304,
+        "stability": 0.09741935483870967,
+        "military": 0.04516129032258065,
+        "labor": 0
+      },
+      "gross": 802490660,
+      "perCapita": 2484,
+      "extractionRate": 0.2645161290322581,
+      "ritualRate": 0.09870967741935482,
+      "upkeep": 96298879,
+      "extracted": 212271723,
+      "ritual": 79213594,
+      "surplus": 414706464,
+      "perCapitaSurplus": 1284,
+      "surplusRate": 0.5167741935483872,
+      "exchange": 0.871509584867963,
+      "radius": 57,
+      "reserveMonths": 3.8,
+      "levy": 6752,
+      "score": 68
+    },
+    {
+      "name": "苇原中国",
+      "slug": "苇原中国",
+      "population": 302000,
+      "populationText": "302K",
+      "area": 104,
+      "traits": [
+        "元素灵体",
+        "命运双生",
+        "魔神之力",
+        "寡头共治",
+        "利益集团",
+        "贡赋经济",
+        "优美诗歌",
+        "依赖征召",
+        "凹凸河岸"
+      ],
+      "traitNames": 9,
+      "mod": {
+        "yield": 0.21393160275518333,
+        "extraction": 0.10306306306306307,
+        "ritual": 0.018018018018018018,
+        "exchange": 0.3030739243287056,
+        "stability": 0.04297297297297298,
+        "military": 0.04504504504504504,
+        "labor": 0.02702702702702702
+      },
+      "gross": 733214688,
+      "perCapita": 2428,
+      "extractionRate": 0.28306306306306306,
+      "ritualRate": 0.07801801801801801,
+      "upkeep": 87985763,
+      "extracted": 207545995,
+      "ritual": 57203957,
+      "surplus": 380478973,
+      "perCapitaSurplus": 1260,
+      "surplusRate": 0.5189189189189191,
+      "exchange": 0.8030739243287056,
+      "radius": 66,
+      "reserveMonths": 3.6,
+      "levy": 6312,
+      "score": 66
+    },
+    {
+      "name": "德拉米共和国",
+      "slug": "德拉米共和国",
+      "population": 2760,
+      "populationText": "2.76K",
+      "area": 104,
+      "traits": [
+        "凡俗之胎",
+        "业障深重",
+        "风中残烛",
+        "广场政治",
+        "血海深仇",
+        "利益集团",
+        "贵族势力",
+        "劳役制度",
+        "调控主义",
+        "河谷灌溉",
+        "安土重迁",
+        "圣林",
+        "圣山",
+        "社会等级",
+        "独特葬俗",
+        "浪漫主义",
+        "奇迹工匠",
+        "公共建设",
+        "慈善主义",
+        "家庭纽带",
+        "哲人主义",
+        "保守务实",
+        "诗人传统",
+        "优美诗歌",
+        "崇尚乐舞",
+        "眺望远方",
+        "魅力非凡",
+        "法师社会",
+        "术胄统治",
+        "四角学派",
+        "其疾如风",
+        "首生之水",
+        "侵略如火",
+        "不动如山",
+        "动如雷震",
+        "其徐如林",
+        "孤立主义",
+        "文化孤岛",
+        "依赖征召",
+        "职业军团",
+        "战争法师",
+        "潮汐水道"
+      ],
+      "traitNames": 42,
+      "mod": {
+        "yield": 0.1460095285353809,
+        "extraction": 0.04439024390243902,
+        "ritual": 0.04878048780487804,
+        "exchange": 0.06009105445515448,
+        "stability": 0.09059233449477351,
+        "military": 0.10801393728222995,
+        "labor": 0.045296167247386755
+      },
+      "gross": 6325973,
+      "perCapita": 2292,
+      "extractionRate": 0.224390243902439,
+      "ritualRate": 0.10878048780487803,
+      "upkeep": 759117,
+      "extracted": 1419487,
+      "ritual": 688142,
+      "surplus": 3459227,
+      "perCapitaSurplus": 1253,
+      "surplusRate": 0.5468292682926831,
+      "exchange": 0.5600910544551545,
+      "radius": 55,
+      "reserveMonths": 3.4,
+      "levy": 61,
+      "score": 66
+    },
+    {
+      "name": "雅典",
+      "slug": "雅典",
+      "population": 142000,
+      "populationText": "142K",
+      "area": 91,
+      "traits": [
+        "元素灵体",
+        "草木浮萍",
+        "魔神之力",
+        "寡头共治",
+        "利益集团",
+        "集团政治",
+        "派系倾轧",
+        "文化辐射",
+        "圣地",
+        "劳役制度",
+        "贡赋经济",
+        "大迁徙的记忆",
+        "慈善主义",
+        "公共建设",
+        "哲人主义",
+        "崇尚乐舞",
+        "依赖征召",
+        "灰岩台地"
+      ],
+      "traitNames": 18,
+      "mod": {
+        "yield": 0.2114888369466989,
+        "extraction": 0.08421686746987951,
+        "ritual": 0.04216867469879518,
+        "exchange": 0.36153981105025834,
+        "stability": 0.0019277108433734952,
+        "military": 0.04216867469879518,
+        "labor": 0.06626506024096385
+      },
+      "gross": 344062830,
+      "perCapita": 2423,
+      "extractionRate": 0.2642168674698795,
+      "ritualRate": 0.10216867469879518,
+      "upkeep": 41287540,
+      "extracted": 90907203,
+      "ritual": 35152443,
+      "surplus": 176715644,
+      "perCapitaSurplus": 1244,
+      "surplusRate": 0.5136144578313253,
+      "exchange": 0.8615398110502583,
+      "radius": 65,
+      "reserveMonths": 3.6,
+      "levy": 2960,
+      "score": 66
+    },
+    {
+      "name": "玉海国",
+      "slug": "玉海国",
+      "population": 263000,
+      "populationText": "263K",
+      "area": 325,
+      "traits": [
+        "凡俗之胎",
+        "草木浮萍",
+        "风中残烛",
+        "贵族势力",
+        "僧侣集团",
+        "军事兄弟会",
+        "多元联合",
+        "边民自治社群",
+        "蛮族",
+        "圣地",
+        "劳役制度",
+        "神庙经济",
+        "以物易物",
+        "贡赋经济",
+        "社会等级",
+        "圣山",
+        "巫鬼之风",
+        "神化祖先",
+        "合众为一",
+        "昭昭天命",
+        "律法主义",
+        "深奥能量",
+        "依赖征召",
+        "凹凸河岸"
+      ],
+      "traitNames": 24,
+      "mod": {
+        "yield": 0.25697582217549736,
+        "extraction": 0.05134366925064599,
+        "ritual": 0.09819121447028424,
+        "exchange": 0.28466129487683967,
+        "stability": 0.07684754521963824,
+        "military": 0.07751937984496124,
+        "labor": 0.05684754521963824
+      },
+      "gross": 661169282,
+      "perCapita": 2514,
+      "extractionRate": 0.23134366925064598,
+      "ritualRate": 0.15819121447028422,
+      "upkeep": 79340314,
+      "extracted": 152957328,
+      "ritual": 104591172,
+      "surplus": 324280469,
+      "perCapitaSurplus": 1233,
+      "surplusRate": 0.49046511627906986,
+      "exchange": 0.7846612948768397,
+      "radius": 107,
+      "reserveMonths": 3.7,
+      "levy": 5668,
+      "score": 64
+    },
+    {
+      "name": "学城",
+      "slug": "学城",
+      "population": 1300,
+      "populationText": "1.3K",
+      "area": 65,
+      "traits": [
+        "元素灵体",
+        "草木浮萍",
+        "野性精怪",
+        "寡头共治",
+        "利益集团",
+        "圣地",
+        "派系倾轧",
+        "缓冲地带",
+        "朝秦暮楚",
+        "以物易物",
+        "轮作公社",
+        "慈善主义",
+        "浪漫主义",
+        "法师社会",
+        "术胄统治",
+        "四角学派",
+        "无分元素",
+        "炼金学派",
+        "文化孤岛",
+        "哲人主义",
+        "奇迹工匠",
+        "公共建设",
+        "凹凸河岸"
+      ],
+      "traitNames": 23,
+      "mod": {
+        "yield": 0.07439100866234755,
+        "extraction": 0.025839793281653745,
+        "ritual": 0.09201550387596899,
+        "exchange": -0.006823456608017357,
+        "stability": -0.005167958656330751,
+        "military": 0.09167958656330749,
+        "labor": 0
+      },
+      "gross": 2793417,
+      "perCapita": 2149,
+      "extractionRate": 0.20583979328165375,
+      "ritualRate": 0.152015503875969,
+      "upkeep": 335210,
+      "extracted": 574996,
+      "ritual": 424643,
+      "surplus": 1458568,
+      "perCapitaSurplus": 1122,
+      "surplusRate": 0.5221447028423772,
+      "exchange": 0.49317654339198264,
+      "radius": 44,
+      "reserveMonths": 3,
+      "levy": 28,
+      "score": 61
     },
     {
       "name": "脱欢兀鲁斯",
       "slug": "脱欢兀鲁斯",
-      "population": 25800,
-      "populationText": "25.8K",
-      "area": 210,
+      "population": 32400,
+      "populationText": "32.4K",
+      "area": 143,
       "traits": [
         "地脉衍生",
         "草木浮萍",
@@ -1037,607 +1502,36 @@ export default {
       ],
       "traitNames": 43,
       "mod": {
-        "yield": 0.14829105304535173,
-        "extraction": 0.03260296540362438,
+        "yield": 0.13402775341231826,
+        "extraction": 0.10260296540362437,
         "ritual": 0.049423393739703454,
-        "exchange": 0.14740556007919126,
-        "stability": 0.07271828665568368,
+        "exchange": 0.20345082863930916,
+        "stability": 0.10271828665568368,
         "military": 0.08237232289950576,
         "labor": 0.036243822075782535
       },
-      "gross": 59251818,
-      "perCapita": 2297,
-      "extractionRate": 0.2126029654036244,
+      "gross": 73484998,
+      "perCapita": 2268,
+      "extractionRate": 0.2826029654036244,
       "ritualRate": 0.10942339373970345,
-      "upkeep": 7110218,
-      "extracted": 12597112,
-      "ritual": 6483535,
-      "surplus": 33060953,
-      "perCapitaSurplus": 1281,
-      "surplusRate": 0.5579736408566721,
-      "exchange": 0.6474055600791913,
-      "radius": 79,
-      "reserveMonths": 3.5,
-      "levy": 559,
-      "score": 68
-    },
-    {
-      "name": "遴选",
-      "slug": "遴选",
-      "population": 283000,
-      "populationText": "283K",
-      "area": 78,
-      "traits": [
-        "地脉衍生",
-        "地脉宠儿",
-        "一方霸主",
-        "僧侣集团",
-        "利益集团",
-        "派系倾轧",
-        "贵族势力",
-        "贡赋经济",
-        "尚武传统",
-        "恪守祖训",
-        "神化祖先",
-        "社会等级",
-        "公共建设",
-        "和谐劳作",
-        "优美诗歌",
-        "崇尚乐舞",
-        "凹凸河岸"
-      ],
-      "traitNames": 17,
-      "mod": {
-        "yield": 0.23881200362862867,
-        "extraction": 0.08451612903225807,
-        "ritual": 0.038709677419354833,
-        "exchange": 0.360581798239608,
-        "stability": 0.09741935483870967,
-        "military": 0.04516129032258065,
-        "labor": 0
-      },
-      "gross": 701167594,
-      "perCapita": 2478,
-      "extractionRate": 0.2645161290322581,
-      "ritualRate": 0.09870967741935482,
-      "upkeep": 84140111,
-      "extracted": 185470138,
-      "ritual": 69212027,
-      "surplus": 362345318,
-      "perCapitaSurplus": 1280,
-      "surplusRate": 0.516774193548387,
-      "exchange": 0.860581798239608,
-      "radius": 61,
-      "reserveMonths": 3.7,
-      "levy": 5916,
-      "score": 67
-    },
-    {
-      "name": "昆云",
-      "slug": "昆云",
-      "population": 368000,
-      "populationText": "368K",
-      "area": 145,
-      "traits": [
-        "古龙后裔",
-        "业障深重",
-        "魔神之力",
-        "扩张习俗",
-        "贡赋经济",
-        "生殖崇拜",
-        "公共建设",
-        "神化祖先",
-        "社会等级",
-        "依赖征召",
-        "凹凸河岸"
-      ],
-      "traitNames": 11,
-      "mod": {
-        "yield": 0.23410741887941486,
-        "extraction": 0.12583690987124466,
-        "ritual": 0,
-        "exchange": 0.2795257672893323,
-        "stability": 0.12150214592274679,
-        "military": 0.06866952789699571,
-        "labor": 0.02575107296137339
-      },
-      "gross": 908303060,
-      "perCapita": 2468,
-      "extractionRate": 0.3058369098712447,
-      "ritualRate": 0.06,
-      "upkeep": 108996367,
-      "extracted": 277792601,
-      "ritual": 54498184,
-      "surplus": 467015908,
-      "perCapitaSurplus": 1269,
-      "surplusRate": 0.5141630901287553,
-      "exchange": 0.7795257672893323,
-      "radius": 75,
-      "reserveMonths": 3.7,
-      "levy": 7865,
-      "score": 65
-    },
-    {
-      "name": "德拉米共和国",
-      "slug": "德拉米共和国",
-      "population": 2500,
-      "populationText": "2.5K",
-      "area": 98,
-      "traits": [
-        "凡俗之胎",
-        "业障深重",
-        "风中残烛",
-        "广场政治",
-        "血海深仇",
-        "利益集团",
-        "贵族势力",
-        "劳役制度",
-        "调控主义",
-        "河谷灌溉",
-        "安土重迁",
-        "圣林",
-        "圣山",
-        "社会等级",
-        "独特葬俗",
-        "浪漫主义",
-        "奇迹工匠",
-        "公共建设",
-        "慈善主义",
-        "家庭纽带",
-        "哲人主义",
-        "保守务实",
-        "诗人传统",
-        "优美诗歌",
-        "崇尚乐舞",
-        "眺望远方",
-        "魅力非凡",
-        "法师社会",
-        "术胄统治",
-        "四角学派",
-        "其疾如风",
-        "首生之水",
-        "侵略如火",
-        "不动如山",
-        "动如雷震",
-        "其徐如林",
-        "孤立主义",
-        "文化孤岛",
-        "依赖征召",
-        "职业军团",
-        "战争法师",
-        "潮汐水道"
-      ],
-      "traitNames": 42,
-      "mod": {
-        "yield": 0.14414234050073776,
-        "extraction": 0.04439024390243902,
-        "ritual": 0.04878048780487804,
-        "exchange": 0.057162119643333655,
-        "stability": 0.09059233449477351,
-        "military": 0.10801393728222995,
-        "labor": 0.045296167247386755
-      },
-      "gross": 5720712,
-      "perCapita": 2288,
-      "extractionRate": 0.224390243902439,
-      "ritualRate": 0.10878048780487803,
-      "upkeep": 686485,
-      "extracted": 1283672,
-      "ritual": 622302,
-      "surplus": 3128253,
-      "perCapitaSurplus": 1251,
-      "surplusRate": 0.546829268292683,
-      "exchange": 0.5571621196433336,
-      "radius": 54,
-      "reserveMonths": 3.4,
-      "levy": 55,
-      "score": 66
-    },
-    {
-      "name": "苇原中国",
-      "slug": "苇原中国",
-      "population": 205000,
-      "populationText": "205K",
-      "area": 73,
-      "traits": [
-        "元素灵体",
-        "命运双生",
-        "魔神之力",
-        "寡头共治",
-        "利益集团",
-        "贡赋经济",
-        "优美诗歌",
-        "依赖征召",
-        "凹凸河岸"
-      ],
-      "traitNames": 9,
-      "mod": {
-        "yield": 0.20387707826719423,
-        "extraction": 0.10306306306306307,
-        "ritual": 0.018018018018018018,
-        "exchange": 0.2976038771293176,
-        "stability": 0.04297297297297298,
-        "military": 0.04504504504504504,
-        "labor": 0.02702702702702702
-      },
-      "gross": 493589602,
-      "perCapita": 2408,
-      "extractionRate": 0.28306306306306306,
-      "ritualRate": 0.07801801801801801,
-      "upkeep": 59230752,
-      "extracted": 139716985,
-      "ritual": 38508882,
-      "surplus": 256132983,
-      "perCapitaSurplus": 1249,
-      "surplusRate": 0.518918918918919,
-      "exchange": 0.7976038771293176,
-      "radius": 57,
-      "reserveMonths": 3.6,
-      "levy": 4285,
-      "score": 65
-    },
-    {
-      "name": "雅典",
-      "slug": "雅典",
-      "population": 117000,
-      "populationText": "117K",
-      "area": 117,
-      "traits": [
-        "元素灵体",
-        "草木浮萍",
-        "魔神之力",
-        "寡头共治",
-        "利益集团",
-        "集团政治",
-        "派系倾轧",
-        "文化辐射",
-        "圣地",
-        "劳役制度",
-        "贡赋经济",
-        "大迁徙的记忆",
-        "慈善主义",
-        "公共建设",
-        "哲人主义",
-        "崇尚乐舞",
-        "依赖征召",
-        "灰岩台地"
-      ],
-      "traitNames": 18,
-      "mod": {
-        "yield": 0.20648159513716272,
-        "extraction": 0.08421686746987951,
-        "ritual": 0.04216867469879518,
-        "exchange": 0.34190735337735445,
-        "stability": 0.0019277108433734952,
-        "military": 0.04216867469879518,
-        "labor": 0.06626506024096385
-      },
-      "gross": 282316693,
-      "perCapita": 2413,
-      "extractionRate": 0.2642168674698795,
-      "ritualRate": 0.10216867469879518,
-      "upkeep": 33878003,
-      "extracted": 74592832,
-      "ritual": 28843922,
-      "surplus": 145001935,
-      "perCapitaSurplus": 1239,
-      "surplusRate": 0.5136144578313252,
-      "exchange": 0.8419073533773545,
-      "radius": 71,
-      "reserveMonths": 3.6,
-      "levy": 2439,
-      "score": 66
-    },
-    {
-      "name": "克洛斯",
-      "slug": "克洛斯",
-      "population": 22000,
-      "populationText": "22K",
-      "area": 17,
-      "traits": [
-        "凡俗之胎",
-        "业障深重",
-        "风中残烛",
-        "贵族势力",
-        "扩张习俗",
-        "利益集团",
-        "多元联合",
-        "血海深仇",
-        "技术优势",
-        "恐怖统治",
-        "劳役制度",
-        "国家奴隶",
-        "神庙经济",
-        "以物易物",
-        "调控主义",
-        "轮作公社",
-        "河谷灌溉",
-        "垂直游牧",
-        "社会等级",
-        "尚武传统",
-        "追求财富",
-        "眺望远方",
-        "神化祖先",
-        "长于统治",
-        "育马者",
-        "鞍马为家",
-        "边区民族",
-        "四角学派",
-        "孤立主义",
-        "文化孤岛",
-        "长弓竞赛",
-        "依赖征召",
-        "动物伙伴"
-      ],
-      "traitNames": 33,
-      "mod": {
-        "yield": 0.17117735437158188,
-        "extraction": 0.09052631578947368,
-        "ritual": 0.02526315789473684,
-        "exchange": 0.13178113466165736,
-        "stability": 0.07105263157894737,
-        "military": 0.1305263157894737,
-        "labor": 0.06736842105263158
-      },
-      "gross": 51531804,
-      "perCapita": 2342,
-      "extractionRate": 0.27052631578947367,
-      "ritualRate": 0.08526315789473685,
-      "upkeep": 6183816,
-      "extracted": 13940709,
-      "ritual": 4393764,
-      "surplus": 27013514,
-      "perCapitaSurplus": 1228,
-      "surplusRate": 0.5242105263157895,
-      "exchange": 0.6317811346616573,
-      "radius": 31,
-      "reserveMonths": 3.5,
-      "levy": 497,
-      "score": 64
-    },
-    {
-      "name": "玉海国",
-      "slug": "玉海国",
-      "population": 203000,
-      "populationText": "203K",
-      "area": 328,
-      "traits": [
-        "凡俗之胎",
-        "草木浮萍",
-        "风中残烛",
-        "贵族势力",
-        "僧侣集团",
-        "军事兄弟会",
-        "多元联合",
-        "边民自治社群",
-        "蛮族",
-        "圣地",
-        "劳役制度",
-        "神庙经济",
-        "以物易物",
-        "贡赋经济",
-        "社会等级",
-        "圣山",
-        "巫鬼之风",
-        "神化祖先",
-        "合众为一",
-        "昭昭天命",
-        "律法主义",
-        "深奥能量",
-        "依赖征召",
-        "凹凸河岸"
-      ],
-      "traitNames": 24,
-      "mod": {
-        "yield": 0.25025739660886137,
-        "extraction": 0.05134366925064599,
-        "ritual": 0.09819121447028424,
-        "exchange": 0.27082678778338665,
-        "stability": 0.07684754521963824,
-        "military": 0.07751937984496124,
-        "labor": 0.05684754521963824
-      },
-      "gross": 507604503,
-      "perCapita": 2501,
-      "extractionRate": 0.23134366925064598,
-      "ritualRate": 0.15819121447028422,
-      "upkeep": 60912540,
-      "extracted": 117431088,
-      "ritual": 80298573,
-      "surplus": 248962302,
-      "perCapitaSurplus": 1226,
-      "surplusRate": 0.4904651162790699,
-      "exchange": 0.7708267877833866,
-      "radius": 106,
-      "reserveMonths": 3.7,
-      "levy": 4375,
-      "score": 64
-    },
-    {
-      "name": "帕拉夏教团",
-      "slug": "帕拉夏教团",
-      "population": 6300,
-      "populationText": "6.3K",
-      "area": null,
-      "traits": [
-        "元素灵体",
-        "地毯孤儿",
-        "一方霸王",
-        "缓冲地带",
-        "朝贡体系",
-        "僧侣集团",
-        "门阀习俗",
-        "建国主义",
-        "广场政治",
-        "贵族势力",
-        "佣兵经济",
-        "狂信之众",
-        "乐于接济",
-        "文化孤岛",
-        "爱好网络",
-        "四海为家",
-        "诗人传统",
-        "尚武传统",
-        "优秀诗歌",
-        "边缘民族",
-        "家庭纽带",
-        "社会等级",
-        "慈善主义",
-        "通用语",
-        "游语传统",
-        "大迁徙的记忆",
-        "浪漫主义",
-        "依赖征召",
-        "凹凸河岸"
-      ],
-      "traitNames": 29,
-      "mod": {
-        "yield": 0.07855433849464456,
-        "extraction": 0.04415011037527595,
-        "ritual": 0.03973509933774835,
-        "exchange": 0.16146636375657467,
-        "stability": 0.09947019867549671,
-        "military": 0.0794701986754967,
-        "labor": 0.030905077262693165
-      },
-      "gross": 13589785,
-      "perCapita": 2157,
-      "extractionRate": 0.22415011037527593,
-      "ritualRate": 0.09973509933774835,
-      "upkeep": 1630774,
-      "extracted": 3046152,
-      "ritual": 1355379,
-      "surplus": 7557480,
-      "perCapitaSurplus": 1200,
-      "surplusRate": 0.5561147902869755,
-      "exchange": 0.6614663637565746,
-      "radius": 93,
+      "upkeep": 8818200,
+      "extracted": 20767078,
+      "ritual": 8040978,
+      "surplus": 35858742,
+      "perCapitaSurplus": 1107,
+      "surplusRate": 0.4879736408566722,
+      "exchange": 0.7034508286393092,
+      "radius": 70,
       "reserveMonths": 3.2,
-      "levy": 136,
-      "score": 67
-    },
-    {
-      "name": "吉利卡斯至高国",
-      "slug": "吉利卡斯至高国",
-      "population": 5200,
-      "populationText": "5.2K",
-      "area": 101,
-      "traits": [
-        "凡俗之胎",
-        "魔神之力",
-        "强者为王",
-        "神圣家族",
-        "扩张习俗",
-        "利益集团",
-        "派系倾轧",
-        "僧侣集团",
-        "轮作公社",
-        "神庙经济",
-        "大迁徙的记忆",
-        "巨石崇拜",
-        "社会等级",
-        "尚武传统",
-        "奇迹工匠",
-        "神化祖先",
-        "四角学派",
-        "侵略如火",
-        "文化孤岛",
-        "职业军团",
-        "战争法师",
-        "铁矿",
-        "泥炭沼泽",
-        "凹凸河岸",
-        "灌木山地"
-      ],
-      "traitNames": 25,
-      "mod": {
-        "yield": 0.14271938076688015,
-        "extraction": 0.04517587939698492,
-        "ritual": 0.07035175879396983,
-        "exchange": 0.07167977020378874,
-        "stability": 0.060201005025125626,
-        "military": 0.1457286432160804,
-        "labor": 0.010050251256281407
-      },
-      "gross": 11884282,
-      "perCapita": 2285,
-      "extractionRate": 0.2251758793969849,
-      "ritualRate": 0.13035175879396982,
-      "upkeep": 1426114,
-      "extracted": 2676054,
-      "ritual": 1549137,
-      "surplus": 6232977,
-      "perCapitaSurplus": 1199,
-      "surplusRate": 0.5244723618090452,
-      "exchange": 0.5716797702037888,
-      "radius": 55,
-      "reserveMonths": 3.3,
-      "levy": 119,
-      "score": 63
-    },
-    {
-      "name": "学城",
-      "slug": "学城",
-      "population": 18500,
-      "populationText": "18.5K",
-      "area": 93,
-      "traits": [
-        "元素灵体",
-        "草木浮萍",
-        "野性精怪",
-        "寡头共治",
-        "利益集团",
-        "圣地",
-        "派系倾轧",
-        "缓冲地带",
-        "朝秦暮楚",
-        "以物易物",
-        "轮作公社",
-        "慈善主义",
-        "浪漫主义",
-        "法师社会",
-        "术胄统治",
-        "四角学派",
-        "无分元素",
-        "炼金学派",
-        "文化孤岛",
-        "哲人主义",
-        "奇迹工匠",
-        "公共建设",
-        "凹凸河岸"
-      ],
-      "traitNames": 23,
-      "mod": {
-        "yield": 0.13008941518304307,
-        "extraction": 0.025839793281653745,
-        "ritual": 0.09201550387596899,
-        "exchange": 0.11940458489403671,
-        "stability": -0.005167958656330751,
-        "military": 0.09167958656330749,
-        "labor": 0
-      },
-      "gross": 41813308,
-      "perCapita": 2260,
-      "extractionRate": 0.20583979328165375,
-      "ritualRate": 0.152015503875969,
-      "upkeep": 5017597,
-      "extracted": 8606843,
-      "ritual": 6356271,
-      "surplus": 21832597,
-      "perCapitaSurplus": 1180,
-      "surplusRate": 0.5221447028423772,
-      "exchange": 0.6194045848940367,
-      "radius": 56,
-      "reserveMonths": 3.3,
-      "levy": 404,
-      "score": 63
+      "levy": 701,
+      "score": 61
     },
     {
       "name": "八菽之囿",
       "slug": "八菽之囿",
-      "population": 300,
-      "populationText": "0.3K",
-      "area": 50,
+      "population": 412,
+      "populationText": "0.412K",
+      "area": 65,
       "traits": [
         "山岳泰坦",
         "业障深重",
@@ -1664,28 +1558,28 @@ export default {
       ],
       "traitNames": 22,
       "mod": {
-        "yield": 0.04943547119490738,
+        "yield": 0.05158895185944426,
         "extraction": 0.06824858757062147,
         "ritual": 0.12,
-        "exchange": -0.09774916006827397,
+        "exchange": -0.09595459284782656,
         "stability": 0.1490960451977401,
         "military": 0.05084745762711864,
         "labor": 0
       },
-      "gross": 629661,
-      "perCapita": 2099,
+      "gross": 866509,
+      "perCapita": 2103,
       "extractionRate": 0.24824858757062146,
       "ritualRate": 0.18,
-      "upkeep": 75559,
-      "extracted": 156313,
-      "ritual": 113339,
-      "surplus": 284450,
-      "perCapitaSurplus": 948,
+      "upkeep": 103981,
+      "extracted": 215110,
+      "ritual": 155972,
+      "surplus": 391447,
+      "perCapitaSurplus": 950,
       "surplusRate": 0.45175141242937855,
-      "exchange": 0.40225083993172606,
-      "radius": 37,
+      "exchange": 0.4040454071521734,
+      "radius": 41,
       "reserveMonths": 2.7,
-      "levy": 6,
+      "levy": 9,
       "score": 53
     }
   ],
@@ -1695,27 +1589,27 @@ export default {
       "parts": [
         {
           "label": "谷物与根茎",
-          "value": 294410612,
+          "value": 383478184,
           "color": "#8fae6a"
         },
         {
           "label": "织物与陶器",
-          "value": 86292766,
+          "value": 112398778,
           "color": "#b08a4f"
         },
         {
           "label": "盐与黑曜石",
-          "value": 55836495,
+          "value": 72728621,
           "color": "#6f8ba8"
         },
         {
           "label": "贡赋与转输",
-          "value": 45684405,
+          "value": 59505235,
           "color": "#9c6f9c"
         },
         {
           "label": "朝圣与仪式",
-          "value": 25380225,
+          "value": 33058464,
           "color": "#c9a24a"
         }
       ]
@@ -1725,27 +1619,27 @@ export default {
       "parts": [
         {
           "label": "谷物与根茎",
-          "value": 365203,
+          "value": 502575,
           "color": "#8fae6a"
         },
         {
           "label": "织物与陶器",
-          "value": 107042,
+          "value": 147307,
           "color": "#b08a4f"
         },
         {
           "label": "盐与黑曜石",
-          "value": 69263,
+          "value": 95316,
           "color": "#6f8ba8"
         },
         {
           "label": "贡赋与转输",
-          "value": 56669,
+          "value": 77986,
           "color": "#9c6f9c"
         },
         {
           "label": "朝圣与仪式",
-          "value": 31483,
+          "value": 43325,
           "color": "#c9a24a"
         }
       ]
@@ -1755,627 +1649,27 @@ export default {
       "parts": [
         {
           "label": "谷物与根茎",
-          "value": 286281969,
+          "value": 425264519,
           "color": "#8fae6a"
         },
         {
           "label": "织物与陶器",
-          "value": 83910232,
+          "value": 124646497,
           "color": "#b08a4f"
         },
         {
           "label": "盐与黑曜石",
-          "value": 54294856,
+          "value": 80653616,
           "color": "#6f8ba8"
         },
         {
           "label": "贡赋与转输",
-          "value": 44423064,
+          "value": 65989322,
           "color": "#9c6f9c"
         },
         {
           "label": "朝圣与仪式",
-          "value": 24679480,
-          "color": "#c9a24a"
-        }
-      ]
-    },
-    {
-      "name": "昆云",
-      "parts": [
-        {
-          "label": "谷物与根茎",
-          "value": 526815775,
-          "color": "#8fae6a"
-        },
-        {
-          "label": "织物与陶器",
-          "value": 154411520,
-          "color": "#b08a4f"
-        },
-        {
-          "label": "盐与黑曜石",
-          "value": 99913337,
-          "color": "#6f8ba8"
-        },
-        {
-          "label": "贡赋与转输",
-          "value": 81747275,
-          "color": "#9c6f9c"
-        },
-        {
-          "label": "朝圣与仪式",
-          "value": 45415153,
-          "color": "#c9a24a"
-        }
-      ]
-    },
-    {
-      "name": "遴选",
-      "parts": [
-        {
-          "label": "谷物与根茎",
-          "value": 406677205,
-          "color": "#8fae6a"
-        },
-        {
-          "label": "织物与陶器",
-          "value": 119198491,
-          "color": "#b08a4f"
-        },
-        {
-          "label": "盐与黑曜石",
-          "value": 77128435,
-          "color": "#6f8ba8"
-        },
-        {
-          "label": "贡赋与转输",
-          "value": 63105083,
-          "color": "#9c6f9c"
-        },
-        {
-          "label": "朝圣与仪式",
-          "value": 35058380,
-          "color": "#c9a24a"
-        }
-      ]
-    },
-    {
-      "name": "华国",
-      "parts": [
-        {
-          "label": "谷物与根茎",
-          "value": 72848760,
-          "color": "#8fae6a"
-        },
-        {
-          "label": "织物与陶器",
-          "value": 21352223,
-          "color": "#b08a4f"
-        },
-        {
-          "label": "盐与黑曜石",
-          "value": 13816144,
-          "color": "#6f8ba8"
-        },
-        {
-          "label": "贡赋与转输",
-          "value": 11304118,
-          "color": "#9c6f9c"
-        },
-        {
-          "label": "朝圣与仪式",
-          "value": 6280066,
-          "color": "#c9a24a"
-        }
-      ]
-    },
-    {
-      "name": "德拉米共和国",
-      "parts": [
-        {
-          "label": "谷物与根茎",
-          "value": 3318013,
-          "color": "#8fae6a"
-        },
-        {
-          "label": "织物与陶器",
-          "value": 972521,
-          "color": "#b08a4f"
-        },
-        {
-          "label": "盐与黑曜石",
-          "value": 629278,
-          "color": "#6f8ba8"
-        },
-        {
-          "label": "贡赋与转输",
-          "value": 514864,
-          "color": "#9c6f9c"
-        },
-        {
-          "label": "朝圣与仪式",
-          "value": 286036,
-          "color": "#c9a24a"
-        }
-      ]
-    },
-    {
-      "name": "莱塔尼亚",
-      "parts": [
-        {
-          "label": "谷物与根茎",
-          "value": 343554103,
-          "color": "#8fae6a"
-        },
-        {
-          "label": "织物与陶器",
-          "value": 100696892,
-          "color": "#b08a4f"
-        },
-        {
-          "label": "盐与黑曜石",
-          "value": 65156813,
-          "color": "#6f8ba8"
-        },
-        {
-          "label": "贡赋与转输",
-          "value": 53310119,
-          "color": "#9c6f9c"
-        },
-        {
-          "label": "朝圣与仪式",
-          "value": 29616733,
-          "color": "#c9a24a"
-        }
-      ]
-    },
-    {
-      "name": "安格烈",
-      "parts": [
-        {
-          "label": "谷物与根茎",
-          "value": 500437091,
-          "color": "#8fae6a"
-        },
-        {
-          "label": "织物与陶器",
-          "value": 146679837,
-          "color": "#b08a4f"
-        },
-        {
-          "label": "盐与黑曜石",
-          "value": 94910483,
-          "color": "#6f8ba8"
-        },
-        {
-          "label": "贡赋与转输",
-          "value": 77654031,
-          "color": "#9c6f9c"
-        },
-        {
-          "label": "朝圣与仪式",
-          "value": 43141129,
-          "color": "#c9a24a"
-        }
-      ]
-    },
-    {
-      "name": "吉利卡斯至高国",
-      "parts": [
-        {
-          "label": "谷物与根茎",
-          "value": 6892884,
-          "color": "#8fae6a"
-        },
-        {
-          "label": "织物与陶器",
-          "value": 2020328,
-          "color": "#b08a4f"
-        },
-        {
-          "label": "盐与黑曜石",
-          "value": 1307271,
-          "color": "#6f8ba8"
-        },
-        {
-          "label": "贡赋与转输",
-          "value": 1069585,
-          "color": "#9c6f9c"
-        },
-        {
-          "label": "朝圣与仪式",
-          "value": 594214,
-          "color": "#c9a24a"
-        }
-      ]
-    },
-    {
-      "name": "普拉纳",
-      "parts": [
-        {
-          "label": "谷物与根茎",
-          "value": 3110668,
-          "color": "#8fae6a"
-        },
-        {
-          "label": "织物与陶器",
-          "value": 911747,
-          "color": "#b08a4f"
-        },
-        {
-          "label": "盐与黑曜石",
-          "value": 589954,
-          "color": "#6f8ba8"
-        },
-        {
-          "label": "贡赋与转输",
-          "value": 482690,
-          "color": "#9c6f9c"
-        },
-        {
-          "label": "朝圣与仪式",
-          "value": 268161,
-          "color": "#c9a24a"
-        }
-      ]
-    },
-    {
-      "name": "罗讷瓦尼亚",
-      "parts": [
-        {
-          "label": "谷物与根茎",
-          "value": 445357371,
-          "color": "#8fae6a"
-        },
-        {
-          "label": "织物与陶器",
-          "value": 130535781,
-          "color": "#b08a4f"
-        },
-        {
-          "label": "盐与黑曜石",
-          "value": 84464329,
-          "color": "#6f8ba8"
-        },
-        {
-          "label": "贡赋与转输",
-          "value": 69107178,
-          "color": "#9c6f9c"
-        },
-        {
-          "label": "朝圣与仪式",
-          "value": 38392877,
-          "color": "#c9a24a"
-        }
-      ]
-    },
-    {
-      "name": "尼斯特",
-      "parts": [
-        {
-          "label": "谷物与根茎",
-          "value": 344566769,
-          "color": "#8fae6a"
-        },
-        {
-          "label": "织物与陶器",
-          "value": 100993708,
-          "color": "#b08a4f"
-        },
-        {
-          "label": "盐与黑曜石",
-          "value": 65348870,
-          "color": "#6f8ba8"
-        },
-        {
-          "label": "贡赋与转输",
-          "value": 53467257,
-          "color": "#9c6f9c"
-        },
-        {
-          "label": "朝圣与仪式",
-          "value": 29704032,
-          "color": "#c9a24a"
-        }
-      ]
-    },
-    {
-      "name": "白昀",
-      "parts": [
-        {
-          "label": "谷物与根茎",
-          "value": 270097577,
-          "color": "#8fae6a"
-        },
-        {
-          "label": "织物与陶器",
-          "value": 79166531,
-          "color": "#b08a4f"
-        },
-        {
-          "label": "盐与黑曜石",
-          "value": 51225402,
-          "color": "#6f8ba8"
-        },
-        {
-          "label": "贡赋与转输",
-          "value": 41911693,
-          "color": "#9c6f9c"
-        },
-        {
-          "label": "朝圣与仪式",
-          "value": 23284274,
-          "color": "#c9a24a"
-        }
-      ]
-    },
-    {
-      "name": "脱欢兀鲁斯",
-      "parts": [
-        {
-          "label": "谷物与根茎",
-          "value": 34366054,
-          "color": "#8fae6a"
-        },
-        {
-          "label": "织物与陶器",
-          "value": 10072809,
-          "color": "#b08a4f"
-        },
-        {
-          "label": "盐与黑曜石",
-          "value": 6517700,
-          "color": "#6f8ba8"
-        },
-        {
-          "label": "贡赋与转输",
-          "value": 5332664,
-          "color": "#9c6f9c"
-        },
-        {
-          "label": "朝圣与仪式",
-          "value": 2962591,
-          "color": "#c9a24a"
-        }
-      ]
-    },
-    {
-      "name": "雅典",
-      "parts": [
-        {
-          "label": "谷物与根茎",
-          "value": 163743682,
-          "color": "#8fae6a"
-        },
-        {
-          "label": "织物与陶器",
-          "value": 47993838,
-          "color": "#b08a4f"
-        },
-        {
-          "label": "盐与黑曜石",
-          "value": 31054836,
-          "color": "#6f8ba8"
-        },
-        {
-          "label": "贡赋与转输",
-          "value": 25408502,
-          "color": "#9c6f9c"
-        },
-        {
-          "label": "朝圣与仪式",
-          "value": 14115835,
-          "color": "#c9a24a"
-        }
-      ]
-    },
-    {
-      "name": "鸾尾花帝国",
-      "parts": [
-        {
-          "label": "谷物与根茎",
-          "value": 1033667367,
-          "color": "#8fae6a"
-        },
-        {
-          "label": "织物与陶器",
-          "value": 302971470,
-          "color": "#b08a4f"
-        },
-        {
-          "label": "盐与黑曜石",
-          "value": 196040363,
-          "color": "#6f8ba8"
-        },
-        {
-          "label": "贡赋与转输",
-          "value": 160396660,
-          "color": "#9c6f9c"
-        },
-        {
-          "label": "朝圣与仪式",
-          "value": 89109256,
-          "color": "#c9a24a"
-        }
-      ]
-    },
-    {
-      "name": "学城",
-      "parts": [
-        {
-          "label": "谷物与根茎",
-          "value": 24251719,
-          "color": "#8fae6a"
-        },
-        {
-          "label": "织物与陶器",
-          "value": 7108262,
-          "color": "#b08a4f"
-        },
-        {
-          "label": "盐与黑曜石",
-          "value": 4599464,
-          "color": "#6f8ba8"
-        },
-        {
-          "label": "贡赋与转输",
-          "value": 3763198,
-          "color": "#9c6f9c"
-        },
-        {
-          "label": "朝圣与仪式",
-          "value": 2090665,
-          "color": "#c9a24a"
-        }
-      ]
-    },
-    {
-      "name": "维瑞亚帝国",
-      "parts": [
-        {
-          "label": "谷物与根茎",
-          "value": 321229543,
-          "color": "#8fae6a"
-        },
-        {
-          "label": "织物与陶器",
-          "value": 94153487,
-          "color": "#b08a4f"
-        },
-        {
-          "label": "盐与黑曜石",
-          "value": 60922844,
-          "color": "#6f8ba8"
-        },
-        {
-          "label": "贡赋与转输",
-          "value": 49845964,
-          "color": "#9c6f9c"
-        },
-        {
-          "label": "朝圣与仪式",
-          "value": 27692202,
-          "color": "#c9a24a"
-        }
-      ]
-    },
-    {
-      "name": "伊瑟兰议邦",
-      "parts": [
-        {
-          "label": "谷物与根茎",
-          "value": 19469651,
-          "color": "#8fae6a"
-        },
-        {
-          "label": "织物与陶器",
-          "value": 5706622,
-          "color": "#b08a4f"
-        },
-        {
-          "label": "盐与黑曜石",
-          "value": 3692520,
-          "color": "#6f8ba8"
-        },
-        {
-          "label": "贡赋与转输",
-          "value": 3021153,
-          "color": "#9c6f9c"
-        },
-        {
-          "label": "朝圣与仪式",
-          "value": 1678418,
-          "color": "#c9a24a"
-        }
-      ]
-    },
-    {
-      "name": "克洛斯",
-      "parts": [
-        {
-          "label": "谷物与根茎",
-          "value": 29888446,
-          "color": "#8fae6a"
-        },
-        {
-          "label": "织物与陶器",
-          "value": 8760407,
-          "color": "#b08a4f"
-        },
-        {
-          "label": "盐与黑曜石",
-          "value": 5668498,
-          "color": "#6f8ba8"
-        },
-        {
-          "label": "贡赋与转输",
-          "value": 4637862,
-          "color": "#9c6f9c"
-        },
-        {
-          "label": "朝圣与仪式",
-          "value": 2576590,
-          "color": "#c9a24a"
-        }
-      ]
-    },
-    {
-      "name": "薪炎龙庭",
-      "parts": [
-        {
-          "label": "谷物与根茎",
-          "value": 20713394,
-          "color": "#8fae6a"
-        },
-        {
-          "label": "织物与陶器",
-          "value": 6071167,
-          "color": "#b08a4f"
-        },
-        {
-          "label": "盐与黑曜石",
-          "value": 3928402,
-          "color": "#6f8ba8"
-        },
-        {
-          "label": "贡赋与转输",
-          "value": 3214147,
-          "color": "#9c6f9c"
-        },
-        {
-          "label": "朝圣与仪式",
-          "value": 1785637,
-          "color": "#c9a24a"
-        }
-      ]
-    },
-    {
-      "name": "帕拉夏教团",
-      "parts": [
-        {
-          "label": "谷物与根茎",
-          "value": 7882075,
-          "color": "#8fae6a"
-        },
-        {
-          "label": "织物与陶器",
-          "value": 2310263,
-          "color": "#b08a4f"
-        },
-        {
-          "label": "盐与黑曜石",
-          "value": 1494876,
-          "color": "#6f8ba8"
-        },
-        {
-          "label": "贡赋与转输",
-          "value": 1223081,
-          "color": "#9c6f9c"
-        },
-        {
-          "label": "朝圣与仪式",
-          "value": 679489,
+          "value": 36660734,
           "color": "#c9a24a"
         }
       ]
@@ -2385,27 +1679,447 @@ export default {
       "parts": [
         {
           "label": "谷物与根茎",
-          "value": 1553855713,
+          "value": 1908276215,
           "color": "#8fae6a"
         },
         {
           "label": "织物与陶器",
-          "value": 455440468,
+          "value": 559322339,
           "color": "#b08a4f"
         },
         {
           "label": "盐与黑曜石",
-          "value": 294696773,
+          "value": 361914455,
           "color": "#6f8ba8"
         },
         {
           "label": "贡赋与转输",
-          "value": 241115542,
+          "value": 296111826,
           "color": "#9c6f9c"
         },
         {
           "label": "朝圣与仪式",
-          "value": 133953079,
+          "value": 164506570,
+          "color": "#c9a24a"
+        }
+      ]
+    },
+    {
+      "name": "遴选",
+      "parts": [
+        {
+          "label": "谷物与根茎",
+          "value": 465444583,
+          "color": "#8fae6a"
+        },
+        {
+          "label": "织物与陶器",
+          "value": 136423412,
+          "color": "#b08a4f"
+        },
+        {
+          "label": "盐与黑曜石",
+          "value": 88273973,
+          "color": "#6f8ba8"
+        },
+        {
+          "label": "贡赋与转输",
+          "value": 72224159,
+          "color": "#9c6f9c"
+        },
+        {
+          "label": "朝圣与仪式",
+          "value": 40124533,
+          "color": "#c9a24a"
+        }
+      ]
+    },
+    {
+      "name": "德拉米共和国",
+      "parts": [
+        {
+          "label": "谷物与根茎",
+          "value": 3669064,
+          "color": "#8fae6a"
+        },
+        {
+          "label": "织物与陶器",
+          "value": 1075415,
+          "color": "#b08a4f"
+        },
+        {
+          "label": "盐与黑曜石",
+          "value": 695857,
+          "color": "#6f8ba8"
+        },
+        {
+          "label": "贡赋与转输",
+          "value": 569338,
+          "color": "#9c6f9c"
+        },
+        {
+          "label": "朝圣与仪式",
+          "value": 316299,
+          "color": "#c9a24a"
+        }
+      ]
+    },
+    {
+      "name": "莱塔尼亚",
+      "parts": [
+        {
+          "label": "谷物与根茎",
+          "value": 430186288,
+          "color": "#8fae6a"
+        },
+        {
+          "label": "织物与陶器",
+          "value": 126089084,
+          "color": "#b08a4f"
+        },
+        {
+          "label": "盐与黑曜石",
+          "value": 81587055,
+          "color": "#6f8ba8"
+        },
+        {
+          "label": "贡赋与转输",
+          "value": 66753045,
+          "color": "#9c6f9c"
+        },
+        {
+          "label": "朝圣与仪式",
+          "value": 37085025,
+          "color": "#c9a24a"
+        }
+      ]
+    },
+    {
+      "name": "安格烈",
+      "parts": [
+        {
+          "label": "谷物与根茎",
+          "value": 606956540,
+          "color": "#8fae6a"
+        },
+        {
+          "label": "织物与陶器",
+          "value": 177901055,
+          "color": "#b08a4f"
+        },
+        {
+          "label": "盐与黑曜石",
+          "value": 115112447,
+          "color": "#6f8ba8"
+        },
+        {
+          "label": "贡赋与转输",
+          "value": 94182911,
+          "color": "#9c6f9c"
+        },
+        {
+          "label": "朝圣与仪式",
+          "value": 52323840,
+          "color": "#c9a24a"
+        }
+      ]
+    },
+    {
+      "name": "普拉纳",
+      "parts": [
+        {
+          "label": "谷物与根茎",
+          "value": 212040600,
+          "color": "#8fae6a"
+        },
+        {
+          "label": "织物与陶器",
+          "value": 62149831,
+          "color": "#b08a4f"
+        },
+        {
+          "label": "盐与黑曜石",
+          "value": 40214597,
+          "color": "#6f8ba8"
+        },
+        {
+          "label": "贡赋与转输",
+          "value": 32902852,
+          "color": "#9c6f9c"
+        },
+        {
+          "label": "朝圣与仪式",
+          "value": 18279362,
+          "color": "#c9a24a"
+        }
+      ]
+    },
+    {
+      "name": "罗讷瓦尼亚",
+      "parts": [
+        {
+          "label": "谷物与根茎",
+          "value": 574173359,
+          "color": "#8fae6a"
+        },
+        {
+          "label": "织物与陶器",
+          "value": 168292192,
+          "color": "#b08a4f"
+        },
+        {
+          "label": "盐与黑曜石",
+          "value": 108894947,
+          "color": "#6f8ba8"
+        },
+        {
+          "label": "贡赋与转输",
+          "value": 89095866,
+          "color": "#9c6f9c"
+        },
+        {
+          "label": "朝圣与仪式",
+          "value": 49497703,
+          "color": "#c9a24a"
+        }
+      ]
+    },
+    {
+      "name": "帕拉夏教团",
+      "parts": [
+        {
+          "label": "谷物与根茎",
+          "value": 671798252,
+          "color": "#8fae6a"
+        },
+        {
+          "label": "织物与陶器",
+          "value": 196906384,
+          "color": "#b08a4f"
+        },
+        {
+          "label": "盐与黑曜石",
+          "value": 127410013,
+          "color": "#6f8ba8"
+        },
+        {
+          "label": "贡赋与转输",
+          "value": 104244556,
+          "color": "#9c6f9c"
+        },
+        {
+          "label": "朝圣与仪式",
+          "value": 57913642,
+          "color": "#c9a24a"
+        }
+      ]
+    },
+    {
+      "name": "伊瑟兰议邦",
+      "parts": [
+        {
+          "label": "谷物与根茎",
+          "value": 19604044,
+          "color": "#8fae6a"
+        },
+        {
+          "label": "织物与陶器",
+          "value": 5746013,
+          "color": "#b08a4f"
+        },
+        {
+          "label": "盐与黑曜石",
+          "value": 3718008,
+          "color": "#6f8ba8"
+        },
+        {
+          "label": "贡赋与转输",
+          "value": 3042007,
+          "color": "#9c6f9c"
+        },
+        {
+          "label": "朝圣与仪式",
+          "value": 1690004,
+          "color": "#c9a24a"
+        }
+      ]
+    },
+    {
+      "name": "雅典",
+      "parts": [
+        {
+          "label": "谷物与根茎",
+          "value": 199556441,
+          "color": "#8fae6a"
+        },
+        {
+          "label": "织物与陶器",
+          "value": 58490681,
+          "color": "#b08a4f"
+        },
+        {
+          "label": "盐与黑曜石",
+          "value": 37846911,
+          "color": "#6f8ba8"
+        },
+        {
+          "label": "贡赋与转输",
+          "value": 30965655,
+          "color": "#9c6f9c"
+        },
+        {
+          "label": "朝圣与仪式",
+          "value": 17203142,
+          "color": "#c9a24a"
+        }
+      ]
+    },
+    {
+      "name": "维瑞亚帝国",
+      "parts": [
+        {
+          "label": "谷物与根茎",
+          "value": 561599764,
+          "color": "#8fae6a"
+        },
+        {
+          "label": "织物与陶器",
+          "value": 164606827,
+          "color": "#b08a4f"
+        },
+        {
+          "label": "盐与黑曜石",
+          "value": 106510300,
+          "color": "#6f8ba8"
+        },
+        {
+          "label": "贡赋与转输",
+          "value": 87144791,
+          "color": "#9c6f9c"
+        },
+        {
+          "label": "朝圣与仪式",
+          "value": 48413773,
+          "color": "#c9a24a"
+        }
+      ]
+    },
+    {
+      "name": "尼斯特",
+      "parts": [
+        {
+          "label": "谷物与根茎",
+          "value": 422503130,
+          "color": "#8fae6a"
+        },
+        {
+          "label": "织物与陶器",
+          "value": 123837124,
+          "color": "#b08a4f"
+        },
+        {
+          "label": "盐与黑曜石",
+          "value": 80129904,
+          "color": "#6f8ba8"
+        },
+        {
+          "label": "贡赋与转输",
+          "value": 65560831,
+          "color": "#9c6f9c"
+        },
+        {
+          "label": "朝圣与仪式",
+          "value": 36422684,
+          "color": "#c9a24a"
+        }
+      ]
+    },
+    {
+      "name": "学城",
+      "parts": [
+        {
+          "label": "谷物与根茎",
+          "value": 1620182,
+          "color": "#8fae6a"
+        },
+        {
+          "label": "织物与陶器",
+          "value": 474881,
+          "color": "#b08a4f"
+        },
+        {
+          "label": "盐与黑曜石",
+          "value": 307276,
+          "color": "#6f8ba8"
+        },
+        {
+          "label": "贡赋与转输",
+          "value": 251408,
+          "color": "#9c6f9c"
+        },
+        {
+          "label": "朝圣与仪式",
+          "value": 139671,
+          "color": "#c9a24a"
+        }
+      ]
+    },
+    {
+      "name": "白昀",
+      "parts": [
+        {
+          "label": "谷物与根茎",
+          "value": 298980410,
+          "color": "#8fae6a"
+        },
+        {
+          "label": "织物与陶器",
+          "value": 87632189,
+          "color": "#b08a4f"
+        },
+        {
+          "label": "盐与黑曜石",
+          "value": 56703181,
+          "color": "#6f8ba8"
+        },
+        {
+          "label": "贡赋与转输",
+          "value": 46393512,
+          "color": "#9c6f9c"
+        },
+        {
+          "label": "朝圣与仪式",
+          "value": 25774173,
+          "color": "#c9a24a"
+        }
+      ]
+    },
+    {
+      "name": "脱欢兀鲁斯",
+      "parts": [
+        {
+          "label": "谷物与根茎",
+          "value": 42621299,
+          "color": "#8fae6a"
+        },
+        {
+          "label": "织物与陶器",
+          "value": 12492450,
+          "color": "#b08a4f"
+        },
+        {
+          "label": "盐与黑曜石",
+          "value": 8083350,
+          "color": "#6f8ba8"
+        },
+        {
+          "label": "贡赋与转输",
+          "value": 6613650,
+          "color": "#9c6f9c"
+        },
+        {
+          "label": "朝圣与仪式",
+          "value": 3674250,
           "color": "#c9a24a"
         }
       ]
