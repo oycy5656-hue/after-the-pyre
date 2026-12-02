@@ -765,6 +765,7 @@ const resetCfg = () => {
             <button type="button" class="eco-sort" @click="sortKey = 'score'">体质评分</button>
             排序。点任意一行可在左侧查看该国账目。
           </p>
+          <div class="eco-table-wrap">
           <table class="eco-table">
             <thead>
               <tr>
@@ -801,6 +802,7 @@ const resetCfg = () => {
               </tr>
             </tbody>
           </table>
+          </div>
         </section>
       </div>
     </div>
@@ -1259,9 +1261,17 @@ const resetCfg = () => {
   cursor: pointer;
 }
 
+.eco-table-wrap {
+  overflow-x: auto;
+  overflow-y: hidden;
+  margin: 0 -2px;
+  padding: 0 2px;
+}
+
 .eco-table {
   display: table;
   width: 100%;
+  min-width: 700px;
   border-collapse: collapse;
   font-size: 12.5px;
 }
@@ -1556,7 +1566,18 @@ const resetCfg = () => {
   color: var(--vp-c-text-2);
 }
 
-@media (max-width: 1080px) {
+@media (max-width: 1180px) {
+  .eco-layout {
+    grid-template-columns: 230px minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .eco-country-list {
+    max-height: 240px;
+  }
+}
+
+@media (max-width: 820px) {
   .eco-layout {
     grid-template-columns: minmax(0, 1fr);
   }
