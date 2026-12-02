@@ -16,6 +16,16 @@ import { DEFAULT_GROWTH, advanceTurn, emptyTurnState, undoTurn, worldSummary, ST
 
 const unit = { name: 'D（当量）', desc: '一名成年人维持一天基本生活所需的商品与劳务。全大陆通用，不依赖货币。' }
 
+// 数据指纹：国家名单/人口/州数一变就换版本号，避免旧存档的回合快照把页面顶回旧数据
+const DATA_VERSION = (() => {
+  const src = countries.map((c) => `${c.name}:${c.population}`).join('|') + `#${(map.states || []).length}`
+  let h = 5381
+  for (let i = 0; i < src.length; i++) h = ((h * 33) ^ src.charCodeAt(i)) >>> 0
+  return 'v' + h.toString(36)
+})()
+
+const sameVersion = (ov) => !!ov && ov.dataVersion === DATA_VERSION
+
 const clone = (v) => JSON.parse(JSON.stringify(v))
 const cfg = ref({
   base: clone(DEFAULT_BASE),
@@ -40,7 +50,7 @@ const summary = computed(() => worldSummary(turn.value, countries))
 const loadTurn = async () => {
   await loadEdits()
   const ov = getOverride('__turn__')
-  if (ov && typeof ov.turn === 'number') turn.value = { ...emptyTurnState(), ...ov }
+  if (sameVersion(ov) && typeof ov.turn === 'number') turn.value = { ...emptyTurnState(), ...ov }
 }
 
 const download = (filename, text, type) => {
@@ -110,7 +120,7 @@ const doAdvance = async () => {
   turnBusy.value = true
   try {
     const next = advanceTurn(turn.value, countries, { growth: cfg.value.growth })
-    await saveOverride('__turn__', next)
+    await saveOverride('__turn__', { ...next, dataVersion: DATA_VERSION })
     turn.value = next
     turnMsg.value = '已推进 ' + YEARS_PER_TURN + ' 年'
   } catch (e) {
@@ -129,7 +139,7 @@ const doUndo = async () => {
   }
   turnBusy.value = true
   try {
-    await saveOverride('__turn__', prev)
+    await saveOverride('__turn__', { ...prev, dataVersion: DATA_VERSION })
     turn.value = prev
     turnMsg.value = '已回到第 ' + prev.turn + ' 回合'
   } catch (e) {
@@ -165,11 +175,11 @@ onMounted(async () => {
   await loadEdits()
   const tv = getOverride('__turn__')
   turn.value =
-    tv && typeof tv.turn === 'number' && Object.keys(tv.countries || {}).length
+    sameVersion(tv) && typeof tv.turn === 'number' && Object.keys(tv.countries || {}).length
       ? { ...emptyTurnState(), ...tv }
       : buildBaseline()
   const ov = getOverride('__economy__')
-  if (ov) {
+  if (sameVersion(ov)) {
     cfg.value = {
       base: { ...DEFAULT_BASE, ...(ov.base || {}) },
       goods: clone(ov.goods || DEFAULT_GOODS),
@@ -511,7 +521,7 @@ const saveCfg = async () => {
   saving.value = true
   flash.value = ''
   try {
-    await saveOverride('__economy__', cfg.value)
+    await saveOverride('__economy__', { ...cfg.value, dataVersion: DATA_VERSION })
     flash.value = '已保存经济参数，全站生效'
     editing.value = false
   } catch (e) {
