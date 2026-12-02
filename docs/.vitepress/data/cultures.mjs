@@ -1,6 +1,6 @@
 // 由 scripts/build-cultures.mjs 生成：文化名录与各国文化构成
 export default {
- "generatedAt": "2026-11-29",
+ "generatedAt": "2026-12-02",
  "totals": {
   "cells": 21475,
   "population": 66447890
@@ -10,8 +10,8 @@ export default {
    "id": 0,
    "name": "无归属",
    "color": "#8a9a94",
-   "cells": 19749,
-   "population": 60885000,
+   "cells": 19743,
+   "population": 60823000,
    "countries": []
   },
   {
@@ -71,11 +71,6 @@ export default {
      "pop": 42000
     },
     {
-     "name": "太一",
-     "share": 0.049,
-     "pop": 30000
-    },
-    {
      "name": "圣契丹",
      "share": 0.025,
      "pop": 15000
@@ -99,18 +94,36 @@ export default {
    "countries": []
   },
   {
+   "id": 16,
+   "name": "苇原",
+   "color": "#eea92f",
+   "cells": 34,
+   "population": 222424,
+   "countries": [
+    {
+     "name": "苇原中国",
+     "share": 0.6,
+     "pop": 133396
+    },
+    {
+     "name": "太一",
+     "share": 0.171,
+     "pop": 38000
+    },
+    {
+     "name": "八菽之囿",
+     "share": 0,
+     "pop": 28
+    }
+   ]
+  },
+  {
    "id": 55,
    "name": "通昆",
    "color": "#19c9c0",
    "cells": 33,
    "population": 209000,
-   "countries": [
-    {
-     "name": "太一",
-     "share": 0.129,
-     "pop": 27000
-    }
-   ]
+   "countries": []
   },
   {
    "id": 36,
@@ -160,25 +173,6 @@ export default {
    ]
   },
   {
-   "id": 16,
-   "name": "苇原",
-   "color": "#eea92f",
-   "cells": 29,
-   "population": 184424,
-   "countries": [
-    {
-     "name": "苇原中国",
-     "share": 0.723,
-     "pop": 133396
-    },
-    {
-     "name": "八菽之囿",
-     "share": 0,
-     "pop": 28
-    }
-   ]
-  },
-  {
    "id": 34,
    "name": "努恩",
    "color": "#2b9dde",
@@ -221,6 +215,25 @@ export default {
      "name": "圣契丹",
      "share": 0.082,
      "pop": 12000
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "name": "羌",
+   "color": "#3390e1",
+   "cells": 13,
+   "population": 138516,
+   "countries": [
+    {
+     "name": "遴选",
+     "share": 0.3,
+     "pop": 41516
+    },
+    {
+     "name": "太一",
+     "share": 0.173,
+     "pop": 24000
     }
    ]
   },
@@ -282,20 +295,6 @@ export default {
      "name": "罗讷瓦尼亚",
      "share": 0.042,
      "pop": 5000
-    }
-   ]
-  },
-  {
-   "id": 15,
-   "name": "羌",
-   "color": "#3390e1",
-   "cells": 12,
-   "population": 114516,
-   "countries": [
-    {
-     "name": "遴选",
-     "share": 0.363,
-     "pop": 41516
     }
    ]
   },
@@ -1145,18 +1144,18 @@ export default {
    "cells": 6,
    "cultures": [
     {
-     "id": 30,
-     "name": "炎",
-     "cells": 3,
-     "share": 0.526,
-     "pop": 111053
+     "id": 16,
+     "name": "苇原",
+     "cells": 5,
+     "share": 0.613,
+     "pop": 129323
     },
     {
-     "id": 55,
-     "name": "通昆",
-     "cells": 3,
-     "share": 0.474,
-     "pop": 99947
+     "id": 15,
+     "name": "羌",
+     "cells": 1,
+     "share": 0.387,
+     "pop": 81677
     }
    ]
   },

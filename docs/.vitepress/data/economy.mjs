@@ -510,14 +510,14 @@ export default {
       "slug": "太一",
       "population": 211000,
       "populationText": "211K",
-      "area": 109,
+      "area": 76,
       "traits": [],
       "traitNames": 0,
       "mod": {
         "yield": 0.1795801516557251,
         "extraction": 0,
         "ritual": 0,
-        "exchange": 0.2492652696350031,
+        "exchange": 0.2617943020877897,
         "stability": 0.02,
         "military": 0,
         "labor": 0
@@ -532,8 +532,8 @@ export default {
       "surplus": 318581007,
       "perCapitaSurplus": 1510,
       "surplusRate": 0.64,
-      "exchange": 0.7492652696350031,
-      "radius": 65,
+      "exchange": 0.7617943020877898,
+      "radius": 57,
       "reserveMonths": 3.9,
       "levy": 4220,
       "score": 78
